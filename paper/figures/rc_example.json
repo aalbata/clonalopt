@@ -1,0 +1,31 @@
+{
+  "seed": 1,
+  "budget": 10000,
+  "evaluations": 10000,
+  "objective": 0.00010125323295534314,
+  "reference": 0.00010125314659952099,
+  "values": {
+    "R1": {
+      "fitted": 2.7624560789313235,
+      "true": 2.7641384875782604,
+      "unit": "kilohm"
+    },
+    "R2": {
+      "fitted": 2.0905828173815753,
+      "true": 2.0886253819240697,
+      "unit": "kilohm"
+    },
+    "C1": {
+      "fitted": 3.5160077232136664,
+      "true": 3.513765043682183,
+      "unit": "nanofarad"
+    },
+    "C2": {
+      "fitted": 50.675956283982394,
+      "true": 50.53876059555006,
+      "unit": "nanofarad"
+    }
+  },
+  "held_out_error_percent": 0.06454296801785941,
+  "largest_relative_error": 0.002714662702757602
+}

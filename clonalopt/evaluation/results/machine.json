@@ -1,0 +1,19 @@
+{
+  "processor": "13th Gen Intel Core i9-13900H",
+  "cores": 14,
+  "logical_processors": 20,
+  "memory_gb": 63.7,
+  "os": "Windows 11 Pro 10.0.26300",
+  "python": "3.13.17",
+  "numpy": "2.5.2",
+  "blas": "scipy-openblas 0.3.34.0.0",
+  "blas_kernel": "Haswell",
+  "simd": [
+    "X86_V3"
+  ],
+  "scipy": "1.18.1",
+  "pymoo": "0.6.2",
+  "cma": "4.6.0",
+  "threadpoolctl": "3.8.0",
+  "power_throttling": "off"
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+*.egg-info/
+clonalopt/evaluation/results_stored/
+clonalopt/evaluation/results/*.partial

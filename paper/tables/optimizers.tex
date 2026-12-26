@@ -1,0 +1,16 @@
+\begin{tabular}{lrrrrrrcccr}
+\toprule
+ & \multicolumn{3}{c}{Feasible in} & \multicolumn{3}{c}{Near best} & \multicolumn{3}{c}{clonalopt better/no} & Time \\
+ & \multicolumn{3}{c}{most runs} & \multicolumn{3}{c}{known value} & \multicolumn{3}{c}{difference/worse} & (s) \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Method & $10^3$ & $10^4$ & $10^5$ & $10^3$ & $10^4$ & $10^5$ & $10^3$ & $10^4$ & $10^5$ & $10^4$ \\
+\midrule
+clonalopt & \textbf{38} & 41 & 50 & 10 & 20 & 23 &  &  &  & 0.44 \\
+Evolution strategy & \textbf{38} & \textbf{53} & \textbf{55} & 9 & 20 & 26 & 1/47/9 & 14/29/14 & 9/28/20 & 0.39 \\
+Differential evolution & 24 & 27 & 35 & 10 & 19 & 23 & 34/8/15 & 32/10/15 & 29/9/19 & 0.39 \\
+ISRES & 22 & 27 & 35 & 4 & 17 & 23 & 40/16/1 & 36/8/13 & 27/12/18 & 0.37 \\
+CMA-ES & 25 & 34 & 39 & 9 & 21 & 25 & 34/8/15 & 27/14/16 & 21/13/23 & 0.89 \\
+SLSQP & 36 & 46 & 50 & \textbf{18} & \textbf{30} & \textbf{43} & 12/16/29 & 13/9/35 & 11/8/38 & 0.63 \\
+Random search & 19 & 21 & 22 & 3 & 4 & 4 & 55/2/0 & 56/1/0 & 56/1/0 & 0.01 \\
+\bottomrule
+\end{tabular}

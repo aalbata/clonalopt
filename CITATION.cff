@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "clonalopt"
+abstract: "Browser tool and Python package for constrained engineering design with a clonal selection algorithm, with a Python implementation of the 57 problems of the CEC 2020 real-world constrained optimization suite checked against the official MATLAB code, and a comparison with six other optimizers."
+license: MIT
+repository-code: "https://github.com/aalbata/clonalopt"
+keywords:
+  - clonal selection algorithm
+  - constrained optimization
+  - engineering design
+  - artificial immune system
+  - CEC 2020 real-world constrained optimization
+authors:
+  - family-names: "Al Bataineh"
+    given-names: "Ali"
+    email: "aalbataineh@hct.ac.ae"
+    affiliation: "Computer Information Science, Higher Colleges of Technology, Ras Al-Khaimah, United Arab Emirates"
+    orcid: "https://orcid.org/0000-0001-9530-7950"

@@ -1,0 +1,3 @@
+# Store every file exactly as it is, without line-ending conversion, so that recomputed result
+# files can be compared byte for byte with the shipped ones on every platform.
+* -text

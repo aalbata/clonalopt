@@ -1,0 +1,32 @@
+# Packages used by clonalopt, its tests, the study and the paper scripts
+numpy==2.5.2
+scipy==1.18.1
+pymoo==0.6.2
+cma==4.6.0
+threadpoolctl==3.8.0
+matplotlib==3.11.1
+pytest==9.1.1
+# Packages that the ones above depend on
+about-time==4.2.1
+alive-progress==3.3.0
+autograd==1.9.1
+cffi==2.1.1
+colorama==0.4.6
+contourpy==1.4.0
+cycler==0.12.1
+Deprecated==3.0.1
+fonttools==4.69.1
+graphemeu==0.7.2
+iniconfig==2.3.1
+kiwisolver==1.5.1
+moocore==0.3.2
+packaging==26.4
+pillow==13.0.0
+platformdirs==4.16.0
+pluggy==1.7.0
+pycparser==3.12
+Pygments==2.21.1
+pyparsing==3.3.4
+python-dateutil==4.0.0
+tzdata==2026.6
+wrapt==2.5.2

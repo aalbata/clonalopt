@@ -1,0 +1,265 @@
+problem,run,handling,options,new_designs,accepted,f_end,v_end
+5,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,65,-183.62199438043206,4.750968375433005
+5,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9810,134,-307.85310721695544,4.170944989464824
+5,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,81,-366.02709233294013,5.664083472127803
+5,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,88,-321.6627467232315,5.162127394831448
+5,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,82,163.855484765298,7.816081756449148
+5,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,85,-406.31727800321437,2.882655521494438
+5,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,80,-241.64070866909083,4.003324476646306
+5,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,67,-29.83923102192216,5.570589510259837
+5,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,90,-139.68168135285828,3.5201622300803996
+5,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,95,-27.999989848906807,4.6550974622724555
+5,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,75,-129.21992851603994,6.097418260970277
+5,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,825,-122.74394213623259,0.07986294364293538
+5,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,783,-78.83168161505091,0.03867489123013298
+5,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,801,85.93487800132209,0.0602014581761221
+5,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,809,-92.72882940019258,0.021656206102795988
+5,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,821,192.18948043164096,0.01905060975179514
+5,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,962,55.6600984145536,0.02394413626747986
+5,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,836,367.347315840509,0.1305899702071193
+5,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,882,-66.7068755802809,0.039564285995111824
+5,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,816,54.075749966485546,0.024676428593777427
+5,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,778,-179.91978088560973,0.10124352964363285
+5,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,914,-174.02198900335395,0.012523918731144335
+7,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,1.2549550365495934,7.012859700172846
+7,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,1.2064441663764416,7.073092856166194
+7,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,1.6266803806226502,7.29552775810539
+7,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,1.5085855881665784,8.009930661479268
+7,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,1.6465409993282225,6.891805357270794
+7,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,1.5051740210504798,7.940399454970759
+7,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,1.9809732579104007,7.13747131795798
+7,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,2.3161521675557006,6.8750813081876325
+7,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,1.122720566409852,6.712690925286458
+7,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,1.2965963336310697,6.908637491448613
+7,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9360,0,1.08627099994919,6.25441910347309
+7,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,2110,1.5726599532287504,3.5372874902849403
+7,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,2023,1.687278405374906,3.6600946466086643
+7,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,1668,1.536846585002508,4.527260762240566
+7,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,2118,1.8688439260820404,3.3693919604304594
+7,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,1925,1.516792482284851,3.4280249467359774
+7,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,1863,1.4629138298715625,3.937009940909465
+7,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,2136,1.4796745037693853,3.112292547413668
+7,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,1847,1.5275282551482594,4.097054749211244
+7,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,2088,1.6341551343656333,3.2224408404626304
+7,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,1923,1.6418633977124655,3.5659409297596327
+7,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9360,1968,1.382486633530914,3.562080699998508
+12,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9905,1038,2.924830555108559,0.0
+12,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9835,1087,2.9248305542728454,0.0
+12,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9905,1113,2.9248305551199083,0.0
+12,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9905,920,2.9248305741526077,0.0
+12,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9905,1011,2.924830554330497,0.0
+12,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9905,1017,2.9248305748498344,0.0
+12,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9905,1012,2.924830578713439,0.0
+12,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9835,1049,2.9248305568817603,0.0
+12,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9905,1019,2.924830557807666,0.0
+12,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9835,1548,2.946961100411653,0.0
+12,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9905,976,2.924830559052494,0.0
+12,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9835,1267,2.9248305550983185,0.0
+12,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9905,1158,2.9248305557203897,0.0
+12,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9835,1819,2.9469611036978502,0.0
+12,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9835,1308,2.9248305543874036,0.0
+12,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9835,2110,2.9265489274269347,0.0
+12,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9905,1181,2.924830559066134,0.0
+12,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9905,1294,2.9248305578756515,0.0
+12,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9905,1267,2.924830555760258,0.0
+12,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9905,1202,2.9248305544291844,0.0
+12,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9835,2103,2.925542243027337,0.0
+12,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9835,1517,2.9248305588675305,0.0
+13,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,2119,26887.422216032945,0.0
+13,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,1961,26887.42221970838,0.0
+13,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,2009,26887.422228775777,0.0
+13,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,2240,26887.42222407626,0.0
+13,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,2093,26887.42225355882,0.0
+13,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,2090,26887.422235274436,0.0
+13,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,2263,26887.422226494153,0.0
+13,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,2131,26887.422225703944,0.0
+13,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,2033,26887.42222096029,0.0
+13,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,2067,26887.42222136162,0.0
+13,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9850,2155,26887.422220676533,0.0
+13,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,2119,26887.422216032945,0.0
+13,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,1961,26887.42221970838,0.0
+13,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,2009,26887.422228775777,0.0
+13,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,2240,26887.42222407626,0.0
+13,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,2093,26887.42225355882,0.0
+13,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,2090,26887.422235274436,0.0
+13,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,2263,26887.422226494153,0.0
+13,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,2131,26887.422225703944,0.0
+13,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,2033,26887.42222096029,0.0
+13,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,2067,26887.42222136162,0.0
+13,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9850,2155,26887.422220676533,0.0
+18,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,1869,6059.714341434104,0.0
+18,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,1781,6090.526219400038,0.0
+18,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,1697,6059.714336179676,0.0
+18,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,1912,6059.71433966298,0.0
+18,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,1806,6059.7143402715055,0.0
+18,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,1773,6059.714335589153,0.0
+18,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,1826,6059.715310584236,0.0
+18,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,1877,6090.526211302102,0.0
+18,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9860,1963,6410.086764481386,0.0
+18,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,1713,6090.528209945689,0.0
+18,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9900,1687,6059.714338236119,0.0
+18,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,1815,6059.714343292345,0.0
+18,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,1821,6059.714336091752,0.0
+18,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,1837,6059.714335635092,0.0
+18,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,1910,6090.526205631677,0.0
+18,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,1681,6059.71433747709,0.0
+18,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,1731,6059.714342801134,0.0
+18,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,1897,6090.526204823451,0.0
+18,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9860,1891,6090.526202591339,0.0
+18,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,1789,6059.714336772462,0.0
+18,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9880,1611,6772.112579699176,0.0
+18,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9900,1791,6059.7143390753845,0.0
+31,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9700,1322,9.07429830376733e-14,0.0
+31,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9740,1176,4.9442548295760746e-15,0.0
+31,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9700,1308,2.8869956358370593e-15,0.0
+31,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9700,1328,3.806974749372692e-15,0.0
+31,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9700,1216,1.274977079599782e-13,0.0
+31,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9700,1461,3.553510649987432e-16,0.0
+31,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9700,1292,3.286346520661088e-16,0.0
+31,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9680,1338,1.687415582081137e-14,0.0
+31,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9660,1402,4.222724562128396e-15,0.0
+31,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9680,1394,2.2666091129990736e-13,0.0
+31,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9680,1363,1.1976963874043742e-18,0.0
+31,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9700,1322,9.07429830376733e-14,0.0
+31,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9740,1176,4.9442548295760746e-15,0.0
+31,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9700,1308,2.8869956358370593e-15,0.0
+31,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9700,1328,3.806974749372692e-15,0.0
+31,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9700,1216,1.274977079599782e-13,0.0
+31,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9700,1461,3.553510649987432e-16,0.0
+31,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9700,1292,3.286346520661088e-16,0.0
+31,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9680,1338,1.687415582081137e-14,0.0
+31,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9660,1402,4.222724562128396e-15,0.0
+31,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9680,1394,2.2666091129990736e-13,0.0
+31,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9680,1363,1.1976963874043742e-18,0.0
+34,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,30.446082079643446,2.78695848056522
+34,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,27.136382254930012,3.001064704823922
+34,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,27.134902245997157,2.9227879088514856
+34,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,24.761037209110068,3.0507939861027116
+34,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,37.0657867471776,2.840709142332681
+34,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,49.1992807062198,2.5907041152963823
+34,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,41.615014451468184,2.881340573883901
+34,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,46.05317373891734,2.8339059600664336
+34,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,23.19138849883927,2.975411872706044
+34,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,40.74947487332341,2.937686138955894
+34,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,8260,0,50.63910622169024,2.958215091482653
+34,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,2109,37.81832039002018,2.391662979758265
+34,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,2041,41.28097981206888,2.0305531312837064
+34,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,1955,36.946735954497896,2.4194881267923907
+34,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,2744,10.770210519548785,1.9081071287834652
+34,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,1681,36.11518334119717,2.688983648469472
+34,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,2147,19.796587504039508,2.308098380841556
+34,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,1958,17.50955056880525,2.210904094451792
+34,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,1841,49.66069132467041,2.4368027297389454
+34,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,2461,34.30592391910186,2.1476609909812843
+34,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,2066,29.50749882153978,2.234811641650362
+34,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,8260,2323,32.74993577597627,2.2515727744963296
+44,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,273,-5089.198873779205,0.0
+44,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,252,-4972.940757298938,0.0
+44,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,264,-4973.746884694409,0.0
+44,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,243,-4956.605325598611,0.0
+44,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,262,-5029.270536500861,0.0
+44,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,252,-4916.4583599036605,0.0
+44,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,248,-5029.028192848884,0.0
+44,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,235,-4850.350251541236,0.0
+44,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,258,-4881.210049283728,0.0
+44,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,261,-5006.606521709574,0.0
+44,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,247,-4987.96770313174,0.0
+44,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,505,-4932.267907277442,0.0
+44,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,502,-5070.543839014126,0.0
+44,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,492,-4857.960064863754,0.0
+44,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,510,-4979.01890211236,0.0
+44,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,497,-5104.168315328121,0.0
+44,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,505,-5000.770422168673,0.0
+44,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,498,-4895.994950715754,0.0
+44,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,494,-5020.2246967125575,0.0
+44,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,526,-4899.237198590833,0.0
+44,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,545,-4898.010204601323,0.0
+44,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,436,-4921.675496065856,0.0
+47,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,0,0.6243086584524001,6.331684353710118
+47,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,0,1.6510539920034053,4.757027558667081
+47,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,1,0.75562574823964,6.000828814555502
+47,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,0,0.5862051111155537,5.36145995634528
+47,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,0,1.5754190798178531,5.385269270909415
+47,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,0,0.8358440943232874,5.807675994145629
+47,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,0,0.8741914165641484,5.377419201239793
+47,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,0,0.7986038859252352,5.982251752714543
+47,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,0,1.035746248990412,5.828296307230426
+47,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,0,0.556750096741503,5.052118804583605
+47,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9750,0,0.3161919805054748,6.079909784796761
+47,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1654,0.799007924036843,0.6416648762696159
+47,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1663,0.36699746130040606,1.206385360476
+47,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1577,0.886598642377054,1.219443075813037
+47,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1818,0.5099211210584518,1.1094347124071866
+47,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1740,0.6949261532255854,0.5173596589885002
+47,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1917,0.9569625281153212,0.7516065834475847
+47,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1847,1.282092451967651,0.648416875012384
+47,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1649,0.5363886069759308,1.0752749233061691
+47,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1875,1.3135326401647416,0.5333913606221143
+47,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1687,0.9546116973062725,0.6222591301074172
+47,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9750,1597,0.3955924272895157,1.1523852434516713
+50,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,0.7416810183585348,6.760590322907174
+50,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,1.055580210839298,6.265701346630359
+50,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,0.6641412488445834,6.920676427046717
+50,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,0.7537290902721753,6.22401063565932
+50,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,0.3175304910008972,6.470754169492434
+50,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,0.3962336092707839,5.959739743315222
+50,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,0.3191528263373224,5.898596854989104
+50,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,0.9026637366779129,6.453323639715924
+50,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,0.2006188641682694,5.398247995374037
+50,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,0.8761739136696297,5.864207410175274
+50,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9600,0,0.5027292527202403,7.5040762993729695
+50,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1405,0.31230348586997847,2.6796929625686867
+50,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1403,0.7313228483644622,2.332717143850563
+50,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1454,0.477801156976487,3.1275551077008874
+50,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1621,0.319316152620675,1.627195439401375
+50,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1574,0.29357087668071946,2.069929953346686
+50,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1601,0.9087651174698883,2.000006244398513
+50,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1599,0.38904250700273446,2.5555818113353492
+50,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1476,0.3897272180978696,2.5193483530345557
+50,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1565,0.24531837324566927,2.4637705983366383
+50,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1479,0.9076207545258451,2.369650749403177
+50,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9600,1738,0.18111137738753982,1.9097186774725752
+51,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,592,63103.36027028602,17.84668132146515
+51,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,481,72551.55265425969,17.849534001808937
+51,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,527,59135.5627034249,16.311025644408566
+51,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,498,64523.39630953985,17.50326648706227
+51,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,526,58788.82019641006,16.48348056626384
+51,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,540,54607.711337690285,15.731295402559356
+51,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,597,67452.71605206981,16.457652534454937
+51,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,531,57747.038843145805,16.50481662481234
+51,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,537,54895.41188355223,16.288300044057422
+51,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,595,59740.778355474955,16.40861400786544
+51,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,569,53293.1385138364,14.379047284289898
+51,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2457,52399.82824988763,13.150580956041317
+51,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2288,51520.447636526995,13.841338418476125
+51,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2305,42301.64342405159,12.91185846726541
+51,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2330,36191.009907268606,11.562504681502228
+51,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2030,47358.54850478732,12.546469304854595
+51,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2345,44570.32659925979,12.651113765535966
+51,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2321,43247.73833872936,12.466231346499534
+51,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,1871,48866.05956521728,13.411624969725251
+51,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2202,43766.06109436604,13.392627926059712
+51,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2290,45570.85718209954,11.890440749435012
+51,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2044,49589.80121460011,13.109767755355863
+52,0,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,369,65219.4428228101,17.493935047466458
+52,1,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,369,56968.210786572265,17.050046891854315
+52,2,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,293,58116.59673728781,18.202488604038347
+52,3,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,355,71118.94638640308,17.241708390363808
+52,4,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,319,66278.26326720245,18.091707829206676
+52,5,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,369,52589.46652452912,15.323905578927157
+52,6,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,427,56762.79469560418,15.223327034037451
+52,7,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,312,63492.479321308136,18.3262664725851
+52,8,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,425,55897.24301643183,17.363152623565078
+52,9,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,332,56884.137496768264,15.795588198239845
+52,10,each,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,9145,367,60933.15939760971,17.42196029990175
+52,0,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2095,47141.58161753302,12.572327563979501
+52,1,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2520,48211.217029985884,11.394596623689976
+52,2,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2527,44679.88772549152,10.977594088908377
+52,3,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2299,52537.015541162975,12.223745364972604
+52,4,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2390,46009.98604338902,11.483273734132286
+52,5,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2047,47231.507394882625,12.579583261086002
+52,6,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2036,53868.67117279084,13.59879799774733
+52,7,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,1998,47026.81922981321,12.86312091575624
+52,8,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2287,45406.93531863159,12.395787236697554
+52,9,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,1962,59863.74108191655,13.739732746415955
+52,10,mean,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,9145,2242,44207.372314741006,12.178794465796186

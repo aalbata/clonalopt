@@ -1,0 +1,6 @@
+clonalopt & 19 & default settings & 30.8 & 32.9 &  & 9 \\
+Evolution strategy with repair & 26 & $\mu=10$, $\lambda/\mu=5$, $K=15$ & 119.7 & 120.0 &  & 11 \\
+Differential evolution (SciPy) & 112 & \texttt{currenttobest1bin}, population factor 2, crossover probability 0.7, tolerance 0, rules applied to the mean violation & 226.2 & 256.2 & 788.5 & 5 \\
+ISRES (pymoo) & 12 & 50 offspring, ranking probability 0 & 34.4 & 35.1 & 97.6 & 5 \\
+CMA-ES (pycma) & 15 & penalty function, initial step size 0.1, population factor 2 & 59.3 & 62.3 & 92.0 & 7 \\
+SLSQP, repeated starts (SciPy) & 16 & objective scaled to a largest derivative of 10, tolerance $1\times10^{-12}$ & 68.1 & 70.1 & 101.7 & 11 \\

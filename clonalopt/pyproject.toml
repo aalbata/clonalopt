@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clonalopt"
+version = "1.1.0"
+description = "Clonal selection optimizer for constrained engineering design problems, with a browser interface"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Ali Al Bataineh", email = "aalbataineh@hct.ac.ae"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "rwcop", "threadpoolctl>=3.5"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+clonalopt = "clonalopt.app.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+clonalopt = ["app/static/*", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

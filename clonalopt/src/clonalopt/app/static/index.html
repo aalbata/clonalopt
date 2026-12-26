@@ -1,0 +1,216 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT. Copyright (c) 2026 Ali Al Bataineh. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>clonalopt</title>
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="12" cy="20" r="7" class="mark-parent"/>
+      <circle cx="28" cy="11" r="5" class="mark-clone"/>
+      <circle cx="30" cy="22" r="5" class="mark-clone"/>
+      <circle cx="26" cy="32" r="5" class="mark-clone"/>
+      <path d="M19 18 L23 13 M19 20.5 L25 21.5 M18.5 23 L22.5 29" class="mark-line"/>
+    </svg>
+    <div>
+      <h1>clonalopt</h1>
+      <p class="tagline">Clonal selection optimizer for constrained engineering design</p>
+    </div>
+  </div>
+  <nav class="top-actions" aria-label="Page">
+    <button type="button" class="btn btn-quiet" id="about-open">How it works</button>
+  </nav>
+</header>
+
+<main class="layout">
+  <div class="column column-left">
+    <section class="panel role-input" aria-labelledby="problem-title">
+      <h2 class="panel-head" id="problem-title"><span class="step">1</span>Problem</h2>
+      <div class="panel-body">
+        <div class="tabs" role="tablist" aria-label="Problem source">
+          <button type="button" role="tab" class="tab" id="tab-library" aria-controls="library-pane" aria-selected="true">Built-in problems</button>
+          <button type="button" role="tab" class="tab" id="tab-custom" aria-controls="custom-pane" aria-selected="false" tabindex="-1">Your own problem</button>
+        </div>
+
+        <div id="library-pane" role="tabpanel" aria-labelledby="tab-library">
+          <div class="row">
+            <label class="field grow"><span>Category</span><select id="category"></select></label>
+          </div>
+          <label class="field"><span>Search</span>
+            <input id="search" type="search" placeholder="Name or number, for example RC19 or welded" autocomplete="off">
+          </label>
+          <ul id="problem-list" class="problem-list" role="listbox" aria-label="Problems"></ul>
+          <div id="problem-card" class="problem-card" aria-live="polite"></div>
+        </div>
+
+        <div id="custom-pane" role="tabpanel" aria-labelledby="tab-custom" hidden>
+          <div class="row">
+            <label class="field grow"><span>Start from an example</span><select id="example-select"></select></label>
+            <button type="button" class="btn btn-secondary btn-field" id="load-example">Load example</button>
+          </div>
+          <label class="field"><span>Problem name</span>
+            <input id="custom-name" type="text" placeholder="My design problem" autocomplete="off">
+          </label>
+          <div class="subhead">Variables and bounds</div>
+          <div class="table-wrap">
+            <table class="var-table">
+              <thead><tr><th>Name</th><th>Lower</th><th>Upper</th><th>Unit</th><th><span class="sr-only">Remove</span></th></tr></thead>
+              <tbody id="var-rows"></tbody>
+            </table>
+          </div>
+          <button type="button" class="btn btn-small btn-secondary" id="add-var">Add variable</button>
+          <label class="field"><span>Objective to minimize</span>
+            <textarea id="objective" rows="2" spellcheck="false" placeholder="(2*sqrt(2)*A1 + A2) * 100"></textarea>
+          </label>
+          <div class="subhead">Constraints</div>
+          <p class="hint">One per row, written as a comparison, for example <code>x1 + x2 &lt;= 10</code>, <code>x1*x2 &gt;= 3</code> or <code>x1 - x2 = 0</code>.</p>
+          <div id="constraint-rows"></div>
+          <button type="button" class="btn btn-small btn-secondary" id="add-constraint">Add constraint</button>
+          <div class="row">
+            <button type="button" class="btn btn-secondary" id="check-custom">Check problem</button>
+          </div>
+          <div id="custom-message" class="message" aria-live="polite"></div>
+          <details class="help">
+            <summary>Formula rules</summary>
+            <p>Use numbers, the variable names, <code>+ - * / ^</code> (or <code>**</code>), the remainder <code>%</code>, parentheses, <code>pi</code>, <code>e</code> and the functions
+              <code>sin cos tan asin acos atan atan2 sinh cosh tanh exp log log10 log2 sqrt abs floor ceil round min max</code>.
+              Angles are in radians, <code>log</code> is the natural logarithm and <code>round</code> rounds halves away from zero.
+              Write decimal numbers with a point, as in <code>0.5</code>.</p>
+            <p>An inequality <code>a &lt;= b</code> is satisfied when a - b is at most 0. An equality <code>a = b</code> is satisfied when |a - b| is at most 0.0001.
+              <code>&lt;</code> counts as <code>&lt;=</code> and <code>&gt;</code> as <code>&gt;=</code>.</p>
+            <p>To maximize a quantity, minimize its negative value. For a whole number <code>n</code>, write <code>round(n)</code> in every formula. Units are labels and convert nothing.</p>
+            <p>A design counts as a failed evaluation when its objective or a constraint has no finite value, for example after a division by zero or for the logarithm of a negative number. Such a design uses one evaluation and is never reported as feasible.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel role-algorithm" aria-labelledby="algo-title">
+      <h2 class="panel-head" id="algo-title"><span class="step">2</span>Budget and settings</h2>
+      <div class="panel-body">
+        <p class="hint">One evaluation computes the objective and all constraints of one candidate design. Larger budgets give better designs and take longer.</p>
+        <div class="row">
+          <label class="field grow"><span>Evaluation budget</span>
+            <input id="budget" type="number" min="1" step="1" value="10000" inputmode="numeric"></label>
+          <label class="field narrow"><span>Runs</span>
+            <input id="runs" type="number" min="1" max="50" step="1" value="1" inputmode="numeric"></label>
+          <label class="field narrow"><span>Seed</span>
+            <input id="seed" type="number" min="0" step="1" placeholder="random" inputmode="numeric"></label>
+        </div>
+        <div class="chips" role="group" aria-label="Budget presets">
+          <button type="button" class="chip" data-budget="1000">1,000</button>
+          <button type="button" class="chip" data-budget="10000">10,000</button>
+          <button type="button" class="chip" data-budget="100000">100,000</button>
+          <button type="button" class="chip" id="official-budget" hidden>Suite budget</button>
+        </div>
+        <details class="advanced">
+          <summary>Advanced settings</summary>
+          <div class="grid2">
+            <label class="field"><span>Antibodies N</span><input id="s-population" type="text" inputmode="numeric" autocomplete="off"></label>
+            <label class="field"><span>Clone factor &beta;</span><input id="s-clone_factor" type="text" inputmode="decimal" autocomplete="off"></label>
+            <label class="field"><span>Decay &rho;</span><input id="s-decay" type="text" inputmode="decimal" autocomplete="off"></label>
+            <label class="field"><span>Newcomer share d/N</span><input id="s-newcomer_share" type="text" inputmode="decimal" autocomplete="off"></label>
+            <label class="field"><span>Target success share</span><input id="s-target_success" type="text" inputmode="decimal" autocomplete="off"></label>
+            <label class="field"><span>Step factor c</span><input id="s-step_factor" type="text" inputmode="decimal" autocomplete="off"></label>
+            <label class="field"><span>Repair steps (0 switches repair off)</span><input id="s-repair_steps" type="text" inputmode="numeric" autocomplete="off"></label>
+          </div>
+          <p class="hint" id="per-generation"></p>
+          <button type="button" class="btn btn-small btn-secondary" id="reset-settings">Restore defaults</button>
+        </details>
+      </div>
+    </section>
+
+    <section class="panel role-run" aria-labelledby="run-title">
+      <h2 class="panel-head" id="run-title"><span class="step">3</span>Run</h2>
+      <div class="panel-body">
+        <div class="row">
+          <button type="button" class="btn btn-run" id="run">Run</button>
+          <button type="button" class="btn btn-stop" id="stop" aria-disabled="true">Stop</button>
+        </div>
+        <div class="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+        <p id="status" class="status" role="status" aria-live="polite">Choose a problem and press Run.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="column column-right">
+    <section class="panel role-output" aria-labelledby="results-title">
+      <h2 class="panel-head" id="results-title"><span class="step">4</span>Results</h2>
+      <div class="panel-body">
+        <div id="empty-results" class="empty">The convergence curves appear here while the algorithm runs, and the best design and its constraint values when each run finishes.</div>
+        <div id="results" hidden>
+          <p id="results-of" class="results-of"></p>
+          <div id="summary-cards" class="cards"></div>
+          <div class="chart-head">
+            <h3>Best feasible objective</h3>
+            <label class="inline" title="Available when every objective value is positive"><input type="checkbox" id="log-scale"> Logarithmic scale</label>
+          </div>
+          <div id="legend" class="legend"></div>
+          <svg id="chart-objective" class="chart" role="img" aria-label="Best feasible objective value against the number of evaluations"></svg>
+          <h3>Mean constraint violation of the best design</h3>
+          <svg id="chart-violation" class="chart chart-small" role="img" aria-label="Mean constraint violation of the best design against the number of evaluations"></svg>
+          <div id="summary-box"></div>
+          <h3>Best design</h3>
+          <div class="table-wrap"><table id="design-table" class="data"></table></div>
+          <div id="derived-box" hidden>
+            <h3>Derived quantities</h3>
+            <div class="table-wrap"><table id="derived-table" class="data"></table></div>
+          </div>
+          <h3>Constraints at the best design</h3>
+          <div class="table-wrap"><table id="constraint-table" class="data"></table></div>
+          <div id="runs-box" hidden>
+            <h3>All runs</h3>
+            <div class="table-wrap"><table id="runs-table" class="data"></table></div>
+          </div>
+          <div class="exports">
+            <a class="btn btn-secondary" id="export-json">Download results (JSON)</a>
+            <a class="btn btn-secondary" id="export-csv">Download runs (CSV)</a>
+            <a class="btn btn-secondary" id="export-history">Download convergence (CSV)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <span>Everything runs on this computer. Problems and results are not uploaded.</span>
+</footer>
+
+<dialog id="about" aria-labelledby="about-title">
+  <div class="dialog-head">
+    <h2 id="about-title">How the algorithm works</h2>
+    <button type="button" class="btn btn-quiet" id="about-close">Close</button>
+  </div>
+  <div class="dialog-body">
+    <p>The method follows the clonal selection principle of the adaptive immune response. Immune cells whose receptors bind an invader well are copied many times, the copies mutate, and the copies that bind better are kept, while new cells keep the population diverse. CLONALG (de Castro and Von Zuben, 2002) turns these steps into a search method. Each candidate design plays the role of an antibody, and its quality plays the role of affinity.</p>
+    <ul>
+      <li>Every design is copied (cloned), and better designs receive more copies.</li>
+      <li>Each copy is changed at random. Better designs take smaller steps, with step size s exp(&minus;&rho; a) for affinity a between 0 and 1.</li>
+      <li>Each design is replaced by its best copy when that copy is better.</li>
+      <li>The worst designs are replaced by random new ones.</li>
+    </ul>
+    <p>This tool adapts CLONALG to engineering problems with constraints. Designs are real numbers within their bounds, and they are ranked by the feasibility rules of Deb (2000). A design that meets every constraint ranks above one that does not, feasible designs are compared by the objective, and infeasible ones by their mean constraint violation. The run stops after the chosen number of evaluations.</p>
+    <p>After each generation the common step scale s is adjusted by the one-fifth success rule of evolution strategies (Hansen, Arnold and Auger, 2015). It grows when more than one fifth of the copies improved on their design and shrinks when fewer did. Wang, Deshpande and Dadi (2017) used the same rule in a clonal selection algorithm.</p>
+    <p>When the problem has constraints, copies of the best design that violate a constraint are repaired. The gradients of the constraints are estimated at the best design, and each copy is moved by Newton steps toward the constraints it violates. This gradient-based repair goes back to Chootinan and Chen (2006), and Molina-P&eacute;rez and coauthors (2024) describe the step used here. Random steps rarely meet equality constraints exactly, and the repair helps the search satisfy them.</p>
+    <a href="/static/flowchart.pdf" target="_blank" rel="noopener"><img src="/static/flowchart.png" alt="Flowchart of the algorithm: initialization, ranking by the feasibility rules, cloning, hypermutation, evaluation, repair, re-selection, step-size adjustment, replacement of the worst designs, and a budget check that either repeats the loop or reports the best design. Opens as a PDF file."></a>
+    <p class="hint">Select the flowchart to open it as a PDF file, which can be enlarged.</p>
+    <p>The algorithm is random. Different seeds can give different designs, so run it several times on important problems. The same seed, settings, problem and budget repeat a run exactly on the same computer with the same versions of Python and NumPy. On another computer the last digits of the arithmetic can differ, and a run can then take another course.</p>
+    <p class="reference">Chootinan, P. and Chen, A. (2006). Constraint handling in genetic algorithms using a gradient-based repair method. Computers &amp; Operations Research, 33(8), 2263&ndash;2281.</p>
+    <p class="reference">de Castro, L. N. and Von Zuben, F. J. (2002). Learning and optimization using the clonal selection principle. IEEE Transactions on Evolutionary Computation, 6(3), 239&ndash;251.</p>
+    <p class="reference">Deb, K. (2000). An efficient constraint handling method for genetic algorithms. Computer Methods in Applied Mechanics and Engineering, 186(2&ndash;4), 311&ndash;338.</p>
+    <p class="reference">Hansen, N., Arnold, D. V. and Auger, A. (2015). Evolution strategies. In Springer Handbook of Computational Intelligence, 871&ndash;898.</p>
+    <p class="reference">Wang, X., Deshpande, A. S. and Dadi, G. B. (2017). Application of parameters-free adaptive clonal selection in optimization of construction site utilization planning. Journal of Construction Engineering and Project Management, 7(2), 1&ndash;10.</p>
+    <p class="reference">Molina-P&eacute;rez, D., Portilla-Flores, E. A., Mezura-Montes, E., Vega-Alvarado, E. and Calva-Ya&ntilde;ez, M. B. (2024). Efficiently handling constraints in mixed-integer nonlinear programming problems using gradient-based repair differential evolution. PeerJ Computer Science, 10, e2095.</p>
+  </div>
+</dialog>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

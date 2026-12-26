@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rwcop"
+version = "1.1.0"
+description = "Python implementation of the 57 CEC 2020 real-world constrained optimization problems, checked against the official MATLAB code"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Ali Al Bataineh", email = "aalbataineh@hct.ac.ae"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rwcop = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

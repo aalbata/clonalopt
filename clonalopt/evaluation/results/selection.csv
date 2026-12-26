@@ -1,0 +1,201 @@
+method,candidate,score_10000,score_1000,development_problems_feasible_in_most_runs,chosen
+clonalopt,proportional-N20-beta1.39-rho1-repair6,30.810606060606062,46.89015151515152,9,True
+clonalopt,proportional-N20-beta1.39-rho1-repair3,32.93560606060606,47.77272727272727,10,False
+clonalopt,proportional-N20-beta1.39-rho1-repair10,33.61363636363637,46.45454545454546,9,False
+clonalopt,proportional-N10-beta1.71-rho1-repair0,78.97727272727272,44.545454545454554,5,False
+clonalopt,proportional-N20-beta1.39-rho1-repair0,79.70833333333334,91.61742424242425,5,False
+clonalopt,proportional-N50-beta1.11-rho1-repair0,82.2651515151515,146.40151515151516,5,False
+clonalopt,proportional-N20-beta1.39-rho2.5-repair0,86.60606060606061,62.34090909090909,5,False
+clonalopt,proportional-N50-beta1.11-rho2.5-repair0,90.24242424242425,107.9621212121212,5,False
+clonalopt,proportional-N10-beta1.71-rho2.5-repair0,90.93181818181817,38.01515151515151,5,False
+clonalopt,equal-N10-beta0.5-rho1-repair0,96.87878787878788,72.85606060606061,5,False
+clonalopt,equal-N20-beta0.25-rho1-repair0,99.43939393939395,121.84848484848486,5,False
+clonalopt,equal-N10-beta0.5-rho2.5-repair0,114.57575757575758,63.40151515151515,5,False
+clonalopt,equal-N20-beta0.25-rho2.5-repair0,118.24242424242425,100.29545454545455,5,False
+clonalopt,equal-N50-beta0.1-rho1-repair0,135.53030303030303,159.41666666666666,5,False
+clonalopt,equal-N50-beta0.1-rho2.5-repair0,138.32575757575756,141.2045454545455,5,False
+clonalopt,equal-N50-beta0.1-rho0-repair0,140.3257575757576,166.88636363636363,5,False
+clonalopt,equal-N50-beta0.1-rho5-repair0,169.90151515151516,154.37878787878788,5,False
+clonalopt,equal-N50-beta0.1-rho10-repair0,179.22727272727275,188.70833333333334,5,False
+clonalopt,equal-N50-beta0.1-rho20-repair0,196.46212121212122,194.00378787878785,4,False
+es,es population=10 offspring=5 repair_steps=15 restarts=1,119.67045454545456,109.875,11,True
+es,es population=5 offspring=5 repair_steps=15 restarts=1,119.99242424242425,78.16666666666667,10,False
+es,es population=10 offspring=5 repair_steps=20 restarts=1,120.03030303030302,109.45833333333333,11,False
+es,es population=10 offspring=5 repair_steps=10 restarts=1,124.0871212121212,117.06439393939392,11,False
+es,es population=5 offspring=5 repair_steps=10 restarts=1,125.1969696969697,75.12499999999999,10,False
+es,es population=10 offspring=7 repair_steps=10 restarts=1,128.61363636363635,123.8522727272727,11,False
+es,es population=10 offspring=7 repair_steps=6 restarts=1,130.64015151515153,139.20075757575756,11,False
+es,es population=20 offspring=7 repair_steps=10 restarts=1,131.07196969696972,162.2840909090909,11,False
+es,es population=10 offspring=5 repair_steps=6 restarts=1,132.3181818181818,117.49242424242425,11,False
+es,es population=20 offspring=5 repair_steps=10 restarts=1,136.12121212121212,156.3939393939394,11,False
+es,es population=20 offspring=7 repair_steps=6 restarts=1,136.44696969696972,174.67803030303028,10,False
+es,es population=50 offspring=5 repair_steps=10 restarts=1,138.82575757575756,187.0909090909091,11,False
+es,es population=50 offspring=5 repair_steps=6 restarts=1,144.3901515151515,206.88257575757575,11,False
+es,es population=10 offspring=7 repair_steps=3 restarts=1,146.48863636363637,162.48106060606062,11,False
+es,es population=20 offspring=5 repair_steps=6 restarts=1,147.86363636363635,172.49621212121212,11,False
+es,es population=5 offspring=3 repair_steps=10 restarts=1,150.4431818181818,58.9128787878788,10,False
+es,es population=5 offspring=3 repair_steps=15 restarts=1,150.60227272727272,62.80303030303029,11,False
+es,es population=10 offspring=3 repair_steps=15 restarts=1,151.42045454545453,80.38257575757576,11,False
+es,es population=10 offspring=3 repair_steps=10 restarts=1,151.92803030303028,74.37878787878788,11,False
+es,es population=10 offspring=5 repair_steps=3 restarts=1,153.6742424242424,129.80681818181816,11,False
+es,es population=20 offspring=7 repair_steps=3 restarts=1,154.27272727272728,192.69318181818178,11,False
+es,es population=20 offspring=5 repair_steps=3 restarts=1,155.7840909090909,187.57196969696972,11,False
+es,es population=50 offspring=7 repair_steps=10 restarts=1,162.58712121212122,192.6742424242424,9,False
+es,es population=50 offspring=5 repair_steps=3 restarts=1,164.27651515151516,219.44696969696963,10,False
+es,es population=50 offspring=7 repair_steps=6 restarts=1,169.15151515151516,211.36363636363637,9,False
+es,es population=50 offspring=7 repair_steps=3 restarts=1,185.10227272727275,228.4242424242424,9,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.7 tolerance=0 handling=mean,226.20075757575754,212.375,5,True
+de,de strategy=currenttobest1bin popsize=5 recombination=0.9 tolerance=0 handling=mean,256.2424242424242,388.11742424242425,6,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.9 tolerance=0 handling=mean,257.34469696969694,237.98863636363637,7,False
+de,de strategy=best1bin popsize=5 recombination=0.9 tolerance=0 handling=mean,257.6060606060606,362.01893939393943,6,False
+de,de strategy=best1bin popsize=2 recombination=0.7 tolerance=0 handling=mean,259.14393939393943,224.0643939393939,5,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.7 tolerance=1e-06 handling=mean,270.4734848484848,212.48863636363637,5,False
+de,de strategy=best1bin popsize=5 recombination=0.9 tolerance=1e-06 handling=mean,282.40909090909093,362.01893939393943,6,False
+de,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,289.2348484848485,385.37121212121207,5,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.9 tolerance=1e-06 handling=mean,297.2234848484848,388.11742424242425,6,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.9 tolerance=1e-06 handling=mean,300.8901515151515,231.4166666666667,7,False
+de,de strategy=best1bin popsize=2 recombination=0.9 tolerance=0 handling=mean,301.7916666666667,240.86742424242425,6,False
+de,de strategy=best1bin popsize=2 recombination=0.7 tolerance=1e-06 handling=mean,302.905303030303,219.87499999999997,5,False
+de,de strategy=currenttobest1bin popsize=1 recombination=0.5 tolerance=0 handling=mean,310.9318181818182,276.3636363636363,5,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.5 tolerance=0 handling=mean,314.30681818181813,284.0833333333333,5,False
+de,de strategy=currenttobest1bin popsize=1 recombination=0.7 tolerance=0 handling=mean,322.02272727272725,273.1136363636364,7,False
+de,de strategy=best1bin popsize=5 recombination=0.7 tolerance=1e-06 handling=mean,322.5984848484848,385.37121212121207,5,False
+de,de strategy=best1bin popsize=2 recombination=0.9 tolerance=1e-06 handling=mean,324.0113636363636,224.09848484848484,6,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,356.2310606060607,444.3787878787878,5,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.7 tolerance=0.01 handling=mean,369.37878787878793,253.47727272727272,5,False
+de,de strategy=best1bin popsize=5 recombination=0.9 tolerance=0.01 handling=mean,370.43181818181824,377.2386363636363,6,False
+de,de strategy=best1bin popsize=2 recombination=0.7 tolerance=0.01 handling=mean,376.54924242424244,262.09469696969694,5,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.9 tolerance=0.01 handling=mean,379.21969696969694,264.54924242424244,7,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.9 tolerance=0.01 handling=mean,379.94318181818176,408.10227272727275,6,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.7 tolerance=1e-06 handling=mean,405.51893939393943,444.3787878787878,5,False
+de,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0.01 handling=mean,409.5681818181818,391.3787878787878,5,False
+de,de strategy=best1bin popsize=2 recombination=0.9 tolerance=0.01 handling=mean,410.3333333333333,258.4128787878788,6,False
+de,de strategy=best1bin popsize=15 recombination=0.9 tolerance=0 handling=mean,419.469696969697,715.5833333333334,5,False
+de,de strategy=best1bin popsize=15 recombination=0.9 tolerance=1e-06 handling=mean,425.85606060606057,715.5833333333334,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.9 tolerance=0 handling=mean,451.905303030303,760.6136363636364,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.7 tolerance=0 handling=mean,453.965909090909,445.0492424242425,5,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.7 tolerance=0.01 handling=mean,453.9924242424242,457.4772727272727,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.9 tolerance=1e-06 handling=mean,470.8522727272727,760.6136363636364,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.9 tolerance=0 handling=mean,481.1742424242423,480.3977272727273,6,False
+de,de strategy=best1bin popsize=15 recombination=0.9 tolerance=0.01 handling=mean,484.3939393939395,715.5833333333334,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.7 tolerance=1e-06 handling=mean,490.28030303030295,445.0492424242425,5,False
+de,de strategy=best1bin popsize=15 recombination=0.7 tolerance=0 handling=mean,494.8068181818182,766.0416666666666,5,False
+de,de strategy=best1bin popsize=15 recombination=0.7 tolerance=1e-06 handling=mean,495.375,766.0416666666666,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.7 tolerance=0 handling=mean,519.5,707.784090909091,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.9 tolerance=1e-06 handling=mean,525.6856060606061,480.3977272727273,6,False
+de,de strategy=best1bin popsize=15 recombination=0.7 tolerance=0.01 handling=mean,531.3219696969696,766.0416666666666,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.9 tolerance=0.01 handling=mean,535.7916666666666,760.6136363636364,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.9 tolerance=0 handling=mean,547.4166666666666,696.0757575757575,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.7 tolerance=0 handling=mean,548.4886363636364,788.8143939393939,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.7 tolerance=1e-06 handling=mean,557.5113636363636,788.8143939393939,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.7 tolerance=1e-06 handling=mean,560.3712121212121,707.784090909091,5,False
+de,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0,578.5681818181818,565.8181818181819,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.7 tolerance=0.01 handling=mean,598.0643939393939,788.8143939393939,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.9 tolerance=1e-06 handling=mean,600.1742424242424,696.0757575757575,5,False
+de,de strategy=best1bin popsize=2 recombination=0.7 tolerance=0,603.9772727272727,461.7954545454545,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.7 tolerance=0.01 handling=mean,615.181818181818,501.2310606060607,5,False
+de,de strategy=best1bin popsize=5 recombination=0.7 tolerance=1e-06,621.6590909090909,565.8181818181819,5,False
+de,de strategy=best1bin popsize=5 recombination=0.9 tolerance=0,622.1136363636364,529.7575757575758,5,False
+de,de strategy=best1bin popsize=2 recombination=0.7 tolerance=1e-06,632.0416666666666,461.56060606060606,5,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.9 tolerance=0,636.1325757575759,561.5568181818181,5,False
+de,de strategy=best1bin popsize=5 recombination=0.9 tolerance=1e-06,638.1363636363636,529.7575757575758,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.9 tolerance=0.01 handling=mean,639.3939393939395,532.8825757575758,6,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.7 tolerance=0,655.3825757575758,548.340909090909,5,False
+de,de strategy=best1bin popsize=5 recombination=0.5 tolerance=0,659.0227272727273,666.1287878787879,5,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.9 tolerance=0,659.2424242424244,555.7045454545454,5,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.9 tolerance=1e-06,666.8598484848485,561.5568181818181,5,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.7 tolerance=0,675.1060606060606,645.9734848484849,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.7 tolerance=0.01 handling=mean,676.6212121212121,708.0795454545455,5,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.9 tolerance=1e-06,677.75,548.2386363636364,5,False
+de,de strategy=best1bin popsize=15 recombination=0.9 tolerance=0,679.6287878787879,788.3712121212121,5,False
+de,de strategy=best1bin popsize=2 recombination=0.9 tolerance=0,681.5795454545454,490.8939393939393,5,False
+de,de strategy=best1bin popsize=15 recombination=0.9 tolerance=1e-06,687.6136363636364,788.3712121212121,5,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.7 tolerance=1e-06,692.9659090909091,548.469696969697,5,False
+de,de strategy=best1bin popsize=2 recombination=0.9 tolerance=1e-06,699.405303030303,476.01136363636357,5,False
+de,de strategy=best1bin popsize=5 recombination=0.7 tolerance=0.01,702.0984848484849,571.8257575757576,5,False
+de,de strategy=best1bin popsize=5 recombination=0.9 tolerance=0.01,710.9318181818181,545.1666666666666,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.9 tolerance=0.01 handling=mean,718.3560606060606,698.969696969697,5,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.7 tolerance=1e-06,726.9734848484849,645.9734848484849,5,False
+de,de strategy=best1bin popsize=2 recombination=0.7 tolerance=0.01,727.8825757575759,504.1704545454545,5,False
+de,de strategy=best1bin popsize=15 recombination=0.9 tolerance=0.01,728.8712121212121,788.3712121212121,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.9 tolerance=0,733.4696969696971,815.598484848485,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.9 tolerance=1e-06,753.3863636363635,815.598484848485,5,False
+de,de strategy=best1bin popsize=2 recombination=0.9 tolerance=0.01,754.1515151515154,506.6325757575757,5,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.9 tolerance=0.01,758.7803030303031,580.5757575757575,5,False
+de,de strategy=best1bin popsize=15 recombination=0.7 tolerance=0,762.3068181818181,791.348484848485,5,False
+de,de strategy=best1bin popsize=15 recombination=0.7 tolerance=1e-06,763.3749999999999,791.348484848485,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.7 tolerance=0,777.2651515151515,710.435606060606,5,False
+de,de strategy=rand1bin popsize=15 recombination=0.9 tolerance=1e-06 handling=mean,782.6742424242424,927.780303030303,5,False
+de,de strategy=rand1bin popsize=15 recombination=0.9 tolerance=0 handling=mean,782.6742424242424,927.780303030303,5,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.7 tolerance=0.01,782.7803030303031,590.6098484848485,5,False
+de,de strategy=currenttobest1bin popsize=5 recombination=0.7 tolerance=0.01,783.3636363636364,659.0719696969696,5,False
+de,de strategy=currenttobest1bin popsize=2 recombination=0.9 tolerance=0.01,785.1439393939395,584.8295454545454,5,False
+de,de strategy=best1bin popsize=15 recombination=0.7 tolerance=0.01,788.4734848484849,791.348484848485,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.9 tolerance=0,795.6174242424244,847.4431818181816,5,False
+de,de strategy=rand1bin popsize=15 recombination=0.7 tolerance=1e-06 handling=mean,796.909090909091,953.2424242424244,5,False
+de,de strategy=rand1bin popsize=15 recombination=0.7 tolerance=0 handling=mean,796.909090909091,953.2424242424244,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.7 tolerance=0,806.0871212121214,814.7916666666665,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.7 tolerance=0,809.4886363636364,843.7386363636365,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.7 tolerance=1e-06,815.4507575757576,814.7916666666665,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.9 tolerance=0.01,819.8219696969696,815.598484848485,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.7 tolerance=1e-06,820.6098484848485,710.435606060606,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.9 tolerance=0,822.371212121212,717.0113636363636,5,False
+de,de strategy=rand1bin popsize=15 recombination=0.7 tolerance=0.01 handling=mean,835.75,953.2424242424244,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.9 tolerance=1e-06,836.375,717.0113636363636,5,False
+de,de strategy=rand1bin popsize=15 recombination=0.9 tolerance=0.01 handling=mean,840.215909090909,927.780303030303,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.9 tolerance=1e-06,847.0037878787879,847.4431818181816,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.7 tolerance=1e-06,854.9356060606061,843.7386363636365,5,False
+de,de strategy=currenttobest1bin popsize=15 recombination=0.7 tolerance=0.01,863.0492424242425,814.7916666666665,5,False
+de,de strategy=rand1bin popsize=2 recombination=0.7 tolerance=0.01,939.4924242424244,766.8484848484846,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.9 tolerance=0.01,941.4772727272729,850.3371212121211,5,False
+de,de strategy=rand1bin popsize=15 recombination=0.9 tolerance=1e-06,945.7348484848486,946.8484848484849,4,False
+de,de strategy=rand1bin popsize=15 recombination=0.9 tolerance=0,945.7348484848486,946.8484848484849,4,False
+de,de strategy=rand1bin popsize=2 recombination=0.9 tolerance=0.01,956.0378787878786,769.564393939394,5,False
+de,de strategy=rand1bin popsize=5 recombination=0.7 tolerance=0.01,966.4166666666669,844.034090909091,5,False
+de,de strategy=rand1bin popsize=15 recombination=0.7 tolerance=1e-06,978.287878787879,965.8674242424245,5,False
+de,de strategy=rand1bin popsize=15 recombination=0.7 tolerance=0,978.287878787879,965.8674242424245,5,False
+de,de strategy=rand1bin popsize=15 recombination=0.9 tolerance=0.01,1001.026515151515,946.8484848484849,4,False
+de,de strategy=rand1bin popsize=15 recombination=0.7 tolerance=0.01,1014.659090909091,965.8674242424245,5,False
+isres,isres offspring=50 ranking_probability=0,34.359848484848484,45.86742424242425,5,True
+isres,isres offspring=50 ranking_probability=0.15,35.10227272727273,44.73863636363637,5,False
+isres,isres offspring=25 ranking_probability=0.15,35.428030303030305,25.125,6,False
+isres,isres offspring=50 ranking_probability=0.3,39.18560606060606,50.125,5,False
+isres,isres offspring=25 ranking_probability=0.3,41.06439393939394,25.329545454545453,5,False
+isres,isres offspring=50 ranking_probability=0.45,54.85227272727272,58.80681818181819,5,False
+isres,isres offspring=100 ranking_probability=0.3,62.753787878787875,75.26893939393939,5,False
+isres,isres offspring=100 ranking_probability=0.45,72.22348484848486,76.46969696969695,5,False
+isres,isres offspring=200 ranking_probability=0.3,89.11742424242424,88.93181818181819,5,False
+isres,isres offspring=200 ranking_probability=0.45,97.625,93.7121212121212,5,False
+isres,isres offspring=400 ranking_probability=0.3,116.22348484848486,107.25757575757575,5,False
+isres,isres offspring=400 ranking_probability=0.45,120.06439393939394,106.36742424242425,5,False
+cmaes,cmaes handling=penalty step=0.1 population=2,59.27651515151516,70.54166666666667,7,True
+cmaes,cmaes handling=penalty step=0.1 population=1,62.34848484848485,32.00378787878788,7,False
+cmaes,cmaes handling=penalty step=0.5 population=1,63.09848484848485,56.2310606060606,7,False
+cmaes,cmaes handling=penalty step=0.25 population=1,63.200757575757585,47.39772727272727,7,False
+cmaes,cmaes handling=penalty step=0.05 population=2,66.10227272727273,70.56060606060606,7,False
+cmaes,cmaes handling=penalty step=0.25 population=2,69.07575757575758,81.61742424242424,7,False
+cmaes,cmaes handling=penalty step=0.5 population=2,74.1969696969697,89.94318181818181,7,False
+cmaes,cmaes handling=penalty step=0.05 population=4,85.60984848484848,124.61363636363637,7,False
+cmaes,cmaes handling=penalty step=0.1 population=4,89.9621212121212,117.91666666666667,6,False
+cmaes,cmaes handling=lagrangian step=0.25 population=1,91.98863636363636,76.5871212121212,6,False
+cmaes,cmaes handling=lagrangian step=0.1 population=1,95.6098484848485,61.91287878787878,6,False
+cmaes,cmaes handling=lagrangian step=0.5 population=1,96.8901515151515,89.13257575757575,6,False
+cmaes,cmaes handling=lagrangian step=0.1 population=2,102.20075757575756,101.29924242424242,6,False
+cmaes,cmaes handling=lagrangian step=0.25 population=2,108.97348484848483,112.50378787878789,6,False
+cmaes,cmaes handling=lagrangian step=0.5 population=2,116.46590909090911,112.73863636363636,6,False
+slsqp,slsqp scaling=objective gradient=10 tolerance=1e-12,68.08712121212122,80.06060606060605,11,True
+slsqp,slsqp scaling=objective gradient=10 tolerance=1e-09,70.06818181818183,76.31439393939394,11,False
+slsqp,slsqp scaling=all gradient=10 tolerance=1e-09,71.49242424242425,76.59090909090908,11,False
+slsqp,slsqp scaling=all gradient=100 tolerance=1e-09,74.14772727272727,88.40909090909089,11,False
+slsqp,slsqp scaling=objective gradient=1 tolerance=1e-09,74.91287878787878,83.20833333333333,11,False
+slsqp,slsqp scaling=objective gradient=100 tolerance=1e-09,80.63257575757575,85.21212121212122,11,False
+slsqp,slsqp scaling=objective gradient=10 tolerance=1e-15,84.88257575757576,99.58333333333331,11,False
+slsqp,slsqp scaling=objective gradient=100 tolerance=1e-06,85.17803030303031,89.93939393939394,11,False
+slsqp,slsqp scaling=all gradient=1 tolerance=1e-09,88.45833333333333,84.14772727272728,11,False
+slsqp,slsqp scaling=all gradient=100 tolerance=1e-06,95.75757575757576,90.5,11,False
+slsqp,slsqp scaling=objective gradient=10 tolerance=1e-06,98.77651515151517,85.16666666666667,11,False
+slsqp,slsqp scaling=objective gradient=1 tolerance=1e-06,100.21969696969698,87.68560606060606,11,False
+slsqp,slsqp,101.70833333333333,103.67424242424244,10,False
+slsqp,slsqp scaling=all gradient=10 tolerance=1e-06,101.72348484848486,89.39015151515152,11,False
+slsqp,slsqp tolerance=1e-09,107.09090909090908,107.42424242424244,10,False
+slsqp,slsqp scaling=all gradient=1 tolerance=1e-06,112.86363636363636,88.69318181818183,11,False

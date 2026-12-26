@@ -1,0 +1,1271 @@
+table,test,budget,problem,p_holm,result,p_holm_other,result_other
+comparison,es,1000,RC01,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC02,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC03,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC04,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC05,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC06,0.00167932815177358,method better,0.0016464001487976273,method better
+comparison,es,1000,RC07,0.00025220272369069855,method better,0.00025220272369069855,method better
+comparison,es,1000,RC08,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC09,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC10,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC11,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC12,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC13,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC14,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC15,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC16,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC17,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC18,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC19,0.6270282122381562,no significant difference,0.6117348412079572,no significant difference
+comparison,es,1000,RC20,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC21,1.1564413811989447e-07,method better,1.1564413811989447e-07,method better
+comparison,es,1000,RC22,0.1537769816611105,no significant difference,0.15028205025972163,no significant difference
+comparison,es,1000,RC23,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC24,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC25,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC26,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC27,0.13460609342042237,no significant difference,0.13161484689996855,no significant difference
+comparison,es,1000,RC28,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC29,0.09991070374669062,no significant difference,0.09773873192611039,no significant difference
+comparison,es,1000,RC30,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC31,1.0,no significant difference,0.0007201586290303533,method better
+comparison,es,1000,RC32,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC33,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC34,0.31144342686038484,no significant difference,0.3040281071732328,no significant difference
+comparison,es,1000,RC35,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC36,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC37,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC38,0.0006146000989545392,method better,0.0006146000989545392,method better
+comparison,es,1000,RC39,0.08389314852641923,no significant difference,0.08210818791947413,no significant difference
+comparison,es,1000,RC40,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC41,0.001572746937586027,clonalopt better,0.001542501804170911,clonalopt better
+comparison,es,1000,RC42,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC43,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC44,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC45,0.2837842113198859,no significant difference,0.2771845784984932,no significant difference
+comparison,es,1000,RC46,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC47,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC48,0.7554981847383692,no significant difference,0.73661073011991,no significant difference
+comparison,es,1000,RC49,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC50,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC51,0.010319622540673045,method better,0.010109017999026656,method better
+comparison,es,1000,RC52,1.0,no significant difference,1.0,no significant difference
+comparison,es,1000,RC53,0.0048101737683131935,method better,0.004713970292946929,method better
+comparison,es,1000,RC54,1.4970094910439751e-05,method better,1.4970094910439751e-05,method better
+comparison,es,1000,RC55,0.01844047856383321,method better,0.018056301927086685,method better
+comparison,es,1000,RC56,1.2388299114799548e-05,method better,1.2388299114799548e-05,method better
+comparison,es,1000,RC57,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC01,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC02,0.00041746421815780024,clonalopt better,0.000394271761593478,clonalopt better
+comparison,es,10000,RC03,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC04,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC05,0.820428172370852,no significant difference,0.7547939185811837,no significant difference
+comparison,es,10000,RC06,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC07,0.1680169087221298,no significant difference,0.1555712117797498,no significant difference
+comparison,es,10000,RC08,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC09,1.0,no significant difference,0.0004570237453461858,clonalopt better
+comparison,es,10000,RC10,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC11,1.0,no significant difference,0.8740213214956772,no significant difference
+comparison,es,10000,RC12,0.1447084612802264,no significant difference,0.13535289131392142,no significant difference
+comparison,es,10000,RC13,0.0035581867012904533,clonalopt better,1.0,no significant difference
+comparison,es,10000,RC14,0.0009719799672743847,clonalopt better,0.000888667398650866,clonalopt better
+comparison,es,10000,RC15,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC16,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC17,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC18,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC19,0.0017921690508217521,clonalopt better,0.0021581877281775207,clonalopt better
+comparison,es,10000,RC20,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC21,1.0410862180368271e-05,method better,9.954883217249636e-06,method better
+comparison,es,10000,RC22,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC23,0.00039240012769378447,method better,0.00037118930998060695,method better
+comparison,es,10000,RC24,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC25,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC26,0.820428172370852,no significant difference,0.7547939185811837,no significant difference
+comparison,es,10000,RC27,0.544620910515027,no significant difference,0.5027269943215634,no significant difference
+comparison,es,10000,RC28,0.029162473951949472,clonalopt better,0.027218309021819508,clonalopt better
+comparison,es,10000,RC29,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC30,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC31,1.0,no significant difference,1.4713607460569415e-05,clonalopt better
+comparison,es,10000,RC32,0.0001399052365947079,clonalopt better,0.0001617256640023109,clonalopt better
+comparison,es,10000,RC33,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC34,1.7640311304005825e-05,method better,1.6819831708470672e-05,method better
+comparison,es,10000,RC35,2.504594816510255e-07,method better,2.458213431019325e-07,method better
+comparison,es,10000,RC36,8.069240481642457e-08,method better,8.069240481642457e-08,method better
+comparison,es,10000,RC37,1.0,no significant difference,1.0,no significant difference
+comparison,es,10000,RC38,3.376549426062765e-06,method better,3.3076402541023004e-06,method better
+comparison,es,10000,RC39,1.5048007630127811e-05,method better,1.4713607460569415e-05,method better
+comparison,es,10000,RC40,1.0,no significant difference,0.8740213214956772,no significant difference
+comparison,es,10000,RC41,1.0,no significant difference,8.069240481642457e-08,method better
+comparison,es,10000,RC42,0.010269624218395942,method better,0.009607067817209106,method better
+comparison,es,10000,RC43,0.09238341414177444,no significant difference,0.08601214420096241,no significant difference
+comparison,es,10000,RC44,0.00023403338305615995,method better,0.00022171583657951995,method better
+comparison,es,10000,RC45,5.519545882779911e-07,clonalopt better,5.41540350763312e-07,clonalopt better
+comparison,es,10000,RC46,1.0473388278035372e-06,clonalopt better,1.0268027723564092e-06,clonalopt better
+comparison,es,10000,RC47,2.2692667591067455e-07,clonalopt better,2.2280073634866227e-07,clonalopt better
+comparison,es,10000,RC48,1.2838389352575986e-06,clonalopt better,1.2581621565524466e-06,clonalopt better
+comparison,es,10000,RC49,3.1535789071027765e-05,clonalopt better,3.0034084829550256e-05,clonalopt better
+comparison,es,10000,RC50,0.00021911394142872572,clonalopt better,0.0002078773290477654,clonalopt better
+comparison,es,10000,RC51,0.007848953984040315,method better,0.0073583943600377955,method better
+comparison,es,10000,RC52,1.629986339883916e-05,clonalopt better,1.5558960517073745e-05,clonalopt better
+comparison,es,10000,RC53,4.566370970091009e-06,method better,4.4712382415474465e-06,method better
+comparison,es,10000,RC54,5.519545882779911e-07,method better,5.41540350763312e-07,method better
+comparison,es,10000,RC55,9.012512710939465e-05,method better,8.572877944552173e-05,method better
+comparison,es,10000,RC56,8.069240481642457e-08,method better,8.069240481642457e-08,method better
+comparison,es,10000,RC57,4.566370970091009e-06,clonalopt better,4.4712382415474465e-06,clonalopt better
+comparison,es,100000,RC01,2.3348400100102125e-05,method better,1.9457000083418437e-05,method better
+comparison,es,100000,RC02,1.0,no significant difference,0.668261055089356,no significant difference
+comparison,es,100000,RC03,4.376105513003883e-06,method better,3.805309141742507e-06,method better
+comparison,es,100000,RC04,0.001441572248257829,method better,0.0011447779618518053,method better
+comparison,es,100000,RC05,2.185308130259671e-06,method better,1.96231750472297e-06,method better
+comparison,es,100000,RC06,1.0,no significant difference,0.668261055089356,no significant difference
+comparison,es,100000,RC07,1.0,no significant difference,0.9031844080503154,no significant difference
+comparison,es,100000,RC08,1.0,no significant difference,5.545237089221082e-09,method better
+comparison,es,100000,RC09,1.0,no significant difference,2.5973140893642045e-06,clonalopt better
+comparison,es,100000,RC10,1.0,no significant difference,9.857306614621527e-07,clonalopt better
+comparison,es,100000,RC11,0.12349118434852491,no significant difference,1.0,no significant difference
+comparison,es,100000,RC12,1.0,no significant difference,1.0,no significant difference
+comparison,es,100000,RC13,1.0,no significant difference,7.927674859157501e-08,clonalopt better
+comparison,es,100000,RC14,1.0,no significant difference,1.0,no significant difference
+comparison,es,100000,RC15,0.00022787460981783995,method better,0.00018476319714959996,method better
+comparison,es,100000,RC16,9.733663590199646e-06,method better,8.627565454949684e-06,method better
+comparison,es,100000,RC17,6.0950171854693495e-06,method better,1.3336251871777496e-05,method better
+comparison,es,100000,RC18,0.05864323915566624,no significant difference,0.5234506327316321,no significant difference
+comparison,es,100000,RC19,1.0,no significant difference,0.007131430799582401,clonalopt better
+comparison,es,100000,RC20,0.0006651802430325828,method better,1.1164649218810827e-05,method better
+comparison,es,100000,RC21,2.084698901814732e-08,method better,7.927674859157501e-08,method better
+comparison,es,100000,RC22,1.7729565973895286e-06,method better,1.5991373231356532e-06,method better
+comparison,es,100000,RC23,0.0077279461824553515,clonalopt better,0.00042354706720401826,clonalopt better
+comparison,es,100000,RC24,0.00041746421815780024,method better,0.0003362906201826724,method better
+comparison,es,100000,RC25,0.05337619807750002,no significant difference,0.03812585576964288,method better
+comparison,es,100000,RC26,1.790000211811296e-06,method better,1.6110001906301664e-06,method better
+comparison,es,100000,RC27,0.03020219451988761,method better,0.021870554652332407,method better
+comparison,es,100000,RC28,0.026225865133627027,method better,0.01945789993785231,method better
+comparison,es,100000,RC29,1.1942951249031464e-06,method better,1.0794590552009207e-06,method better
+comparison,es,100000,RC30,0.4171404919029085,no significant difference,0.15989176954575587,no significant difference
+comparison,es,100000,RC31,1.0,no significant difference,1.0752876000621766e-07,clonalopt better
+comparison,es,100000,RC32,1.0,no significant difference,0.5022949633334495,no significant difference
+comparison,es,100000,RC33,0.0001946896873733086,method better,0.00015882579759401492,method better
+comparison,es,100000,RC34,0.25640294074559505,no significant difference,0.17485029198595822,no significant difference
+comparison,es,100000,RC35,1.0,no significant difference,0.668261055089356,no significant difference
+comparison,es,100000,RC36,0.2884014904867797,no significant difference,0.1922676603245198,no significant difference
+comparison,es,100000,RC37,1.0,no significant difference,0.9031844080503154,no significant difference
+comparison,es,100000,RC38,0.12711721975173731,no significant difference,0.09395620590345802,no significant difference
+comparison,es,100000,RC39,0.5384948212502434,no significant difference,0.368443825065956,no significant difference
+comparison,es,100000,RC40,1.0,no significant difference,0.016440884769101407,method better
+comparison,es,100000,RC41,1.0,no significant difference,4.2230619541302363e-07,method better
+comparison,es,100000,RC42,0.0001821464115543934,method better,0.00014945346589078433,method better
+comparison,es,100000,RC43,0.00011988433188519814,method better,9.941627522187163e-05,method better
+comparison,es,100000,RC44,0.00014120882984895185,method better,0.00011649728462538528,method better
+comparison,es,100000,RC45,9.733663590199646e-06,clonalopt better,8.627565454949684e-06,clonalopt better
+comparison,es,100000,RC46,0.001441572248257829,clonalopt better,0.0011447779618518053,clonalopt better
+comparison,es,100000,RC47,2.866604972788868e-07,clonalopt better,2.710244701545839e-07,clonalopt better
+comparison,es,100000,RC48,2.3880104977897817e-06,clonalopt better,2.1392594042700126e-06,clonalopt better
+comparison,es,100000,RC49,4.017003835226892e-06,clonalopt better,3.5041948349851607e-06,clonalopt better
+comparison,es,100000,RC50,0.05864323915566624,no significant difference,0.041267464591024386,clonalopt better
+comparison,es,100000,RC51,7.927674859157501e-08,method better,7.927674859157501e-08,method better
+comparison,es,100000,RC52,5.015517749970108e-07,clonalopt better,4.643997916638989e-07,clonalopt better
+comparison,es,100000,RC53,1.0,no significant difference,0.668261055089356,no significant difference
+comparison,es,100000,RC54,0.5384948212502434,no significant difference,0.368443825065956,no significant difference
+comparison,es,100000,RC55,0.09599700003387616,no significant difference,0.06911784002439084,no significant difference
+comparison,es,100000,RC56,0.026225865133627027,clonalopt better,0.01945789993785231,clonalopt better
+comparison,es,100000,RC57,9.728424631544874e-07,clonalopt better,8.994203904635826e-07,clonalopt better
+comparison,de,1000,RC01,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC02,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC03,3.388564831893623e-06,clonalopt better,3.189237488841057e-06,clonalopt better
+comparison,de,1000,RC04,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC05,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC06,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC07,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC08,1.0736450435921113e-05,method better,5.556771613240623e-06,method better
+comparison,de,1000,RC09,0.0005079275136155719,clonalopt better,0.00046639102149517996,clonalopt better
+comparison,de,1000,RC10,1.0,no significant difference,0.7225475264402523,no significant difference
+comparison,de,1000,RC11,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC12,7.996690343666208e-08,method better,7.996690343666208e-08,method better
+comparison,de,1000,RC13,2.889943953764964e-06,method better,2.748063340115982e-06,method better
+comparison,de,1000,RC14,0.9031844080503154,no significant difference,0.7225475264402523,no significant difference
+comparison,de,1000,RC15,1.2880416150384145e-07,method better,1.229494268900305e-07,method better
+comparison,de,1000,RC16,4.1072110894256366e-07,clonalopt better,3.901850534954355e-07,clonalopt better
+comparison,de,1000,RC17,0.0005079275136155719,method better,0.00046639102149517996,method better
+comparison,de,1000,RC18,4.363770648684573e-07,method better,4.134098509280122e-07,method better
+comparison,de,1000,RC19,0.6188126647632378,no significant difference,0.5264297703728444,no significant difference
+comparison,de,1000,RC20,0.00044920540212020047,method better,0.000430031462456861,method better
+comparison,de,1000,RC21,7.996690343666208e-08,method better,7.996690343666208e-08,method better
+comparison,de,1000,RC22,7.261576112048415e-06,method better,6.353879098042363e-06,method better
+comparison,de,1000,RC23,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC24,0.0005079275136155719,method better,0.00046639102149517996,method better
+comparison,de,1000,RC25,0.0022075183080113386,method better,0.0019622384960100788,method better
+comparison,de,1000,RC26,0.6141680654349851,no significant difference,0.5264297703728444,no significant difference
+comparison,de,1000,RC27,7.996690343666208e-08,method better,7.996690343666208e-08,method better
+comparison,de,1000,RC28,9.489660992628208e-08,method better,9.077067036426982e-08,method better
+comparison,de,1000,RC29,1.7374823779066983e-07,method better,1.6561027271098965e-07,method better
+comparison,de,1000,RC30,0.317567036425924,no significant difference,0.2780042301588144,no significant difference
+comparison,de,1000,RC31,1.0,no significant difference,7.996690343666208e-08,method better
+comparison,de,1000,RC32,4.093611332665302e-05,method better,3.801210523189209e-05,method better
+comparison,de,1000,RC33,0.9031844080503154,no significant difference,0.7225475264402523,no significant difference
+comparison,de,1000,RC34,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC35,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC36,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC37,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC38,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC39,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC40,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC41,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC42,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC43,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC44,0.9031844080503154,no significant difference,0.7225475264402523,no significant difference
+comparison,de,1000,RC45,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC46,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC47,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC48,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC49,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC50,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC51,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC52,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC53,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC54,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC55,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC56,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,1000,RC57,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,de,10000,RC01,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC02,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC03,1.0,no significant difference,0.9159413484784533,no significant difference
+comparison,de,10000,RC04,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC05,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC06,7.160000847245184e-07,clonalopt better,6.444000762520665e-07,clonalopt better
+comparison,de,10000,RC07,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC08,1.0,no significant difference,9.431123518374953e-07,clonalopt better
+comparison,de,10000,RC09,0.01532005483401462,clonalopt better,9.077067036426982e-08,clonalopt better
+comparison,de,10000,RC10,1.0,no significant difference,3.385736700156801e-05,clonalopt better
+comparison,de,10000,RC11,4.3794456486946656e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC12,0.005413772147907593,method better,0.00027721618979621525,method better
+comparison,de,10000,RC13,1.0,no significant difference,1.5162461530672922e-05,method better
+comparison,de,10000,RC14,0.01640738316210378,method better,0.012305537371577835,method better
+comparison,de,10000,RC15,5.545237089221082e-09,method better,8.069240481642457e-08,method better
+comparison,de,10000,RC16,7.660689347477885e-05,method better,5.532720084289584e-05,method better
+comparison,de,10000,RC17,0.580981481815622,no significant difference,0.37125614171630883,no significant difference
+comparison,de,10000,RC18,0.18552343641568744,no significant difference,0.019769677300215623,method better
+comparison,de,10000,RC19,0.12975662651093278,no significant difference,0.019769677300215623,clonalopt better
+comparison,de,10000,RC20,0.0009268306882688808,method better,0.00010633081413665186,method better
+comparison,de,10000,RC21,1.9384042420382598e-08,method better,8.069240481642457e-08,method better
+comparison,de,10000,RC22,2.975137756220912e-07,method better,2.6917913032474915e-07,method better
+comparison,de,10000,RC23,0.02983491863882222,method better,0.019769677300215623,method better
+comparison,de,10000,RC24,2.877288330393586e-07,method better,2.615716663994169e-07,method better
+comparison,de,10000,RC25,1.0,no significant difference,1.0,no significant difference
+comparison,de,10000,RC26,7.0385773767714555e-06,method better,5.927223054123331e-06,method better
+comparison,de,10000,RC27,0.0001648276492629839,method better,0.00010665318481722489,method better
+comparison,de,10000,RC28,5.545237089221082e-09,method better,8.069240481642457e-08,method better
+comparison,de,10000,RC29,5.545237089221082e-09,method better,8.069240481642457e-08,method better
+comparison,de,10000,RC30,0.8369928373727236,no significant difference,1.0,no significant difference
+comparison,de,10000,RC31,1.0,no significant difference,1.229494268900305e-07,clonalopt better
+comparison,de,10000,RC32,0.0016173575914956607,method better,1.0,no significant difference
+comparison,de,10000,RC33,7.078281124247768e-08,method better,8.069240481642457e-08,method better
+comparison,de,10000,RC34,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC35,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC36,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC37,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC38,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC39,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC40,6.213396213157582e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC41,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC42,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC43,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC44,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC45,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC46,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC47,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC48,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC49,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC50,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC51,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC52,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC53,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC54,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC55,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC56,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,10000,RC57,7.078281124247768e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,de,100000,RC01,0.0017006404157668808,clonalopt better,0.0013914330674456297,clonalopt better
+comparison,de,100000,RC02,1.8652569121500236e-08,method better,7.779083298913876e-08,method better
+comparison,de,100000,RC03,0.0011541222254516181,method better,0.0008877863272704755,method better
+comparison,de,100000,RC04,3.055376733583012e-06,clonalopt better,2.1824119525592944e-06,clonalopt better
+comparison,de,100000,RC05,0.18771322135630883,no significant difference,0.0850254980921437,no significant difference
+comparison,de,100000,RC06,9.222143086104092e-05,clonalopt better,6.6604366732974e-05,clonalopt better
+comparison,de,100000,RC07,0.00042343186781162263,clonalopt better,0.0003326964675662749,clonalopt better
+comparison,de,100000,RC08,1.0,no significant difference,0.4542707938151145,no significant difference
+comparison,de,100000,RC09,1.0,no significant difference,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC10,1.0,no significant difference,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC11,6.375900608516455e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC12,0.00012937274646950968,method better,3.12043808936345e-07,method better
+comparison,de,100000,RC13,1.0,no significant difference,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC14,0.007888063134956535,method better,0.004732837880973921,method better
+comparison,de,100000,RC15,5.545237089221082e-09,method better,7.779083298913876e-08,method better
+comparison,de,100000,RC16,7.15644739384642e-09,method better,7.779083298913876e-08,method better
+comparison,de,100000,RC17,2.0060338002598339e-07,method better,9.89452986424459e-07,method better
+comparison,de,100000,RC18,4.995528274445828e-05,method better,0.0013914330674456297,method better
+comparison,de,100000,RC19,0.18771322135630883,no significant difference,0.0019968006238830723,clonalopt better
+comparison,de,100000,RC20,0.00028507724701396403,method better,1.6718392499900361e-07,method better
+comparison,de,100000,RC21,1.8652569121500236e-08,method better,7.779083298913876e-08,method better
+comparison,de,100000,RC22,6.194629004662383e-08,method better,7.227067172106113e-08,method better
+comparison,de,100000,RC23,0.18771322135630883,no significant difference,0.06117348412079572,no significant difference
+comparison,de,100000,RC24,6.506142395455241e-08,method better,7.779083298913876e-08,method better
+comparison,de,100000,RC25,0.00024202689554515328,method better,0.00018152017165886498,method better
+comparison,de,100000,RC26,6.506142395455241e-08,method better,7.779083298913876e-08,method better
+comparison,de,100000,RC27,3.055376733583012e-06,method better,2.1824119525592944e-06,method better
+comparison,de,100000,RC28,5.545237089221082e-09,method better,7.779083298913876e-08,method better
+comparison,de,100000,RC29,5.545237089221082e-09,method better,7.779083298913876e-08,method better
+comparison,de,100000,RC30,0.18771322135630883,no significant difference,5.545237089221082e-09,method better
+comparison,de,100000,RC31,1.0,no significant difference,0.02449900789887575,clonalopt better
+comparison,de,100000,RC32,0.0012938860731965284,method better,0.8158901548607471,no significant difference
+comparison,de,100000,RC33,5.545237089221082e-09,method better,7.779083298913876e-08,method better
+comparison,de,100000,RC34,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC35,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC36,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC37,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC38,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC39,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC40,5.339304274951845e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC41,5.545237089221082e-09,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC42,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC43,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC44,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC45,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC46,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC47,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC48,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC49,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC50,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC51,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC52,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC53,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC54,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC55,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC56,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,de,100000,RC57,6.506142395455241e-08,clonalopt better,7.779083298913876e-08,clonalopt better
+comparison,isres,1000,RC01,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC02,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC03,5.905659102184953e-07,clonalopt better,5.905659102184953e-07,clonalopt better
+comparison,isres,1000,RC04,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC05,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC06,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC07,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC08,0.04915395820544766,clonalopt better,0.04773154854574228,clonalopt better
+comparison,isres,1000,RC09,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC10,0.006349352982890635,clonalopt better,0.006349352982890635,clonalopt better
+comparison,isres,1000,RC11,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC12,0.3236622531158335,no significant difference,0.2966903986895141,no significant difference
+comparison,isres,1000,RC13,3.200870863753632e-06,clonalopt better,3.200870863753632e-06,clonalopt better
+comparison,isres,1000,RC14,0.00021210817713177542,clonalopt better,0.00021210817713177542,clonalopt better
+comparison,isres,1000,RC15,4.185874204103888e-06,clonalopt better,4.185874204103888e-06,clonalopt better
+comparison,isres,1000,RC16,3.936120578289378e-07,clonalopt better,3.936120578289378e-07,clonalopt better
+comparison,isres,1000,RC17,0.7745301640549513,no significant difference,0.6970771476494563,no significant difference
+comparison,isres,1000,RC18,1.0,no significant difference,1.0,no significant difference
+comparison,isres,1000,RC19,1.0,no significant difference,1.0,no significant difference
+comparison,isres,1000,RC20,0.5503551471688306,no significant difference,0.5003228610625733,no significant difference
+comparison,isres,1000,RC21,0.18473520064216228,no significant difference,0.18473520064216228,no significant difference
+comparison,isres,1000,RC22,1.0,no significant difference,1.0,no significant difference
+comparison,isres,1000,RC23,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC24,1.0,no significant difference,1.0,no significant difference
+comparison,isres,1000,RC25,1.0,no significant difference,1.0,no significant difference
+comparison,isres,1000,RC26,1.0,no significant difference,1.0,no significant difference
+comparison,isres,1000,RC27,0.18473520064216228,no significant difference,0.18473520064216228,no significant difference
+comparison,isres,1000,RC28,0.18473520064216228,no significant difference,0.18473520064216228,no significant difference
+comparison,isres,1000,RC29,0.14916588403059766,no significant difference,0.14916588403059766,no significant difference
+comparison,isres,1000,RC30,1.0,no significant difference,1.0,no significant difference
+comparison,isres,1000,RC31,1.0,no significant difference,0.21510932828887772,no significant difference
+comparison,isres,1000,RC32,3.2696458299927114e-07,clonalopt better,3.2696458299927114e-07,clonalopt better
+comparison,isres,1000,RC33,0.0013227602204958998,method better,0.0013227602204958998,method better
+comparison,isres,1000,RC34,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC35,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC36,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC37,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC38,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC39,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC40,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC41,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC42,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC43,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC44,1.0,no significant difference,1.0,no significant difference
+comparison,isres,1000,RC45,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC46,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC47,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC48,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC49,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC50,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC51,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC52,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC53,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC54,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC55,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC56,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,1000,RC57,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,isres,10000,RC01,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC02,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC03,1.1987620795298903e-07,clonalopt better,1.0424018082868611e-07,clonalopt better
+comparison,isres,10000,RC04,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC05,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC06,7.384316359816392e-06,clonalopt better,5.333117370978505e-06,clonalopt better
+comparison,isres,10000,RC07,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC08,1.0,no significant difference,4.878234157846217e-07,clonalopt better
+comparison,isres,10000,RC09,1.8721995391465815e-05,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC10,0.0005975282305622493,clonalopt better,2.4247617706905725e-06,clonalopt better
+comparison,isres,10000,RC11,4.5478858659521526e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC12,1.0,no significant difference,0.7832803415314495,no significant difference
+comparison,isres,10000,RC13,1.0,no significant difference,0.0015460367416062553,method better
+comparison,isres,10000,RC14,0.020854534390068635,clonalopt better,0.01622019341449783,clonalopt better
+comparison,isres,10000,RC15,5.04888563565171e-07,method better,4.363770648684573e-07,method better
+comparison,isres,10000,RC16,7.361412369217679e-08,method better,8.069240481642457e-08,method better
+comparison,isres,10000,RC17,1.3832450613586958e-06,method better,3.810569613566482e-06,method better
+comparison,isres,10000,RC18,1.0,no significant difference,1.0,no significant difference
+comparison,isres,10000,RC19,0.14599917216601796,no significant difference,1.0,no significant difference
+comparison,isres,10000,RC20,0.00028507724701396403,method better,1.0203904808004744e-07,method better
+comparison,isres,10000,RC21,2.011551571926496e-08,method better,8.069240481642457e-08,method better
+comparison,isres,10000,RC22,0.0001770996695442992,method better,0.0001328247521582244,method better
+comparison,isres,10000,RC23,0.0019855968105298096,clonalopt better,0.0016251611027216744,clonalopt better
+comparison,isres,10000,RC24,5.392123528081914e-07,method better,4.621820166927355e-07,method better
+comparison,isres,10000,RC25,0.12904257685407258,no significant difference,0.09678193264055443,no significant difference
+comparison,isres,10000,RC26,8.919625021468046e-07,method better,7.135700017174436e-07,method better
+comparison,isres,10000,RC27,0.0003003170618097418,method better,0.00023596340570765427,method better
+comparison,isres,10000,RC28,1.1122105822216619e-07,method better,1.0203904808004744e-07,method better
+comparison,isres,10000,RC29,7.70694334721922e-09,method better,8.069240481642457e-08,method better
+comparison,isres,10000,RC30,0.003452821716904115,clonalopt better,0.0028544938964728565,clonalopt better
+comparison,isres,10000,RC31,1.0,no significant difference,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC32,0.0012938860731965284,method better,1.0,no significant difference
+comparison,isres,10000,RC33,7.361412369217679e-08,method better,8.069240481642457e-08,method better
+comparison,isres,10000,RC34,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC35,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC36,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC37,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC38,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC39,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC40,6.457058809751998e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC41,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC42,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC43,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC44,1.0,no significant difference,0.9159413484784533,no significant difference
+comparison,isres,10000,RC45,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC46,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC47,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC48,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC49,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC50,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC51,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC52,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC53,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC54,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC55,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC56,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,10000,RC57,7.361412369217679e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC01,1.0,no significant difference,1.0,no significant difference
+comparison,isres,100000,RC02,8.087494753768292e-08,method better,1.5497175197271156e-07,method better
+comparison,isres,100000,RC03,0.3251328820019266,no significant difference,0.1806293788899592,no significant difference
+comparison,isres,100000,RC04,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC05,0.10570623886787758,no significant difference,0.06166197267292859,no significant difference
+comparison,isres,100000,RC06,0.00012147819470829862,clonalopt better,8.098546313886574e-05,clonalopt better
+comparison,isres,100000,RC07,7.365986374090585e-05,clonalopt better,5.039885413851453e-05,clonalopt better
+comparison,isres,100000,RC08,1.0,no significant difference,1.151360563546257e-06,clonalopt better
+comparison,isres,100000,RC09,1.0,no significant difference,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC10,1.0,no significant difference,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC11,2.8861442280211778e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC12,0.00012937274646950968,method better,4.621820166927355e-07,method better
+comparison,isres,100000,RC13,1.0,no significant difference,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC14,1.0,no significant difference,1.0,no significant difference
+comparison,isres,100000,RC15,5.545237089221082e-09,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC16,6.911707931431107e-08,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC17,1.9384042420382598e-08,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC18,2.3127170777693064e-05,method better,0.1786280818543438,no significant difference
+comparison,isres,100000,RC19,0.22942727054659967,no significant difference,0.0028525723198329603,clonalopt better
+comparison,isres,100000,RC20,0.00030408239681489497,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC21,1.9384042420382598e-08,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC22,6.911707931431107e-08,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC23,1.0,no significant difference,0.41254177650882523,no significant difference
+comparison,isres,100000,RC24,6.911707931431107e-08,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC25,4.386502467979897e-05,method better,3.385736700156801e-05,method better
+comparison,isres,100000,RC26,6.911707931431107e-08,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC27,1.205916022764197e-07,method better,1.0203904808004744e-07,method better
+comparison,isres,100000,RC28,5.545237089221082e-09,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC29,5.545237089221082e-09,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC30,0.22942727054659967,no significant difference,0.0028525723198329603,clonalopt better
+comparison,isres,100000,RC31,1.0,no significant difference,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC32,0.0015095337520626166,method better,1.0,no significant difference
+comparison,isres,100000,RC33,6.911707931431107e-08,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC34,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC35,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC36,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC37,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC38,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC39,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC40,5.4482696683182094e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC41,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC42,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC43,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC44,6.911707931431107e-08,method better,8.069240481642457e-08,method better
+comparison,isres,100000,RC45,9.191939162396728e-07,clonalopt better,6.794041989597582e-07,clonalopt better
+comparison,isres,100000,RC46,4.928653307310764e-07,clonalopt better,3.901850534954355e-07,clonalopt better
+comparison,isres,100000,RC47,1.8449018091989472e-07,clonalopt better,1.5497175197271156e-07,clonalopt better
+comparison,isres,100000,RC48,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC49,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC50,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC51,1.2204983376720527e-06,clonalopt better,8.876351546705838e-07,clonalopt better
+comparison,isres,100000,RC52,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC53,0.013538914784777204,clonalopt better,0.008331639867555203,clonalopt better
+comparison,isres,100000,RC54,0.0011328388947227331,clonalopt better,0.000830748522796671,clonalopt better
+comparison,isres,100000,RC55,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC56,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,isres,100000,RC57,6.911707931431107e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,cmaes,1000,RC01,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC02,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC03,2.9451215267548007e-06,clonalopt better,2.6996947328585675e-06,clonalopt better
+comparison,cmaes,1000,RC04,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC05,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC06,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC07,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC08,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,1000,RC09,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC10,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,1000,RC11,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC12,7.856397530619431e-08,method better,7.996690343666208e-08,method better
+comparison,cmaes,1000,RC13,7.856397530619431e-08,method better,7.996690343666208e-08,method better
+comparison,cmaes,1000,RC14,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,1000,RC15,2.591255459683359e-06,method better,2.391928116630793e-06,method better
+comparison,cmaes,1000,RC16,4.365052379875835e-07,clonalopt better,4.1082845928243154e-07,clonalopt better
+comparison,cmaes,1000,RC17,1.4819203089386505e-06,method better,1.3760688583001753e-06,method better
+comparison,cmaes,1000,RC18,1.0336375794069688e-06,method better,9.647284074465042e-07,method better
+comparison,cmaes,1000,RC19,2.9451215267548007e-06,method better,2.6996947328585675e-06,method better
+comparison,cmaes,1000,RC20,7.844567335562421e-09,method better,7.996690343666208e-08,method better
+comparison,cmaes,1000,RC21,7.856397530619431e-08,method better,7.996690343666208e-08,method better
+comparison,cmaes,1000,RC22,0.052786661103950486,no significant difference,0.04618832846595668,method better
+comparison,cmaes,1000,RC23,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC24,0.0043064847269549305,method better,0.003827986423959938,method better
+comparison,cmaes,1000,RC25,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,1000,RC26,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,1000,RC27,7.856397530619431e-08,method better,7.996690343666208e-08,method better
+comparison,cmaes,1000,RC28,7.508521207387564e-06,method better,6.757669086648807e-06,method better
+comparison,cmaes,1000,RC29,7.856397530619431e-08,method better,7.996690343666208e-08,method better
+comparison,cmaes,1000,RC30,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,1000,RC31,1.0,no significant difference,7.996690343666208e-08,method better
+comparison,cmaes,1000,RC32,7.856397530619431e-08,method better,7.996690343666208e-08,method better
+comparison,cmaes,1000,RC33,7.856397530619431e-08,method better,7.996690343666208e-08,method better
+comparison,cmaes,1000,RC34,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC35,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC36,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC37,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC38,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC39,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC40,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC41,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC42,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC43,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC44,4.5912792073846745e-07,method better,4.3043242569231325e-07,method better
+comparison,cmaes,1000,RC45,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC46,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC47,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC48,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC49,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC50,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC51,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC52,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC53,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC54,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC55,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC56,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,1000,RC57,7.856397530619431e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,cmaes,10000,RC01,0.06767644565696071,no significant difference,0.04164704348120659,clonalopt better
+comparison,cmaes,10000,RC02,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC03,0.5723926127938552,no significant difference,0.2861963063969276,no significant difference
+comparison,cmaes,10000,RC04,0.010208809125119346,clonalopt better,0.006380505703199591,clonalopt better
+comparison,cmaes,10000,RC05,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,10000,RC06,0.0018278660319590134,clonalopt better,0.0011544417043951663,clonalopt better
+comparison,cmaes,10000,RC07,9.788658610666187e-05,clonalopt better,6.809501642202565e-05,clonalopt better
+comparison,cmaes,10000,RC08,1.0,no significant difference,6.249248666454247e-06,method better
+comparison,cmaes,10000,RC09,1.0,no significant difference,5.387988132111347e-07,method better
+comparison,cmaes,10000,RC10,1.0,no significant difference,0.0025005462358229794,method better
+comparison,cmaes,10000,RC11,4.3794456486946656e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC12,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,10000,RC13,1.0,no significant difference,5.545237089221082e-09,method better
+comparison,cmaes,10000,RC14,0.060781259249165866,no significant difference,0.03907366666017806,method better
+comparison,cmaes,10000,RC15,5.545237089221082e-09,method better,7.455195779444204e-08,method better
+comparison,cmaes,10000,RC16,1.0,no significant difference,0.9159413484784533,no significant difference
+comparison,cmaes,10000,RC17,3.0929935222383717e-07,method better,1.174975421379045e-06,method better
+comparison,cmaes,10000,RC18,0.03490679288865232,method better,0.0010583876809065339,method better
+comparison,cmaes,10000,RC19,0.22942727054659967,no significant difference,7.480516629263077e-08,method better
+comparison,cmaes,10000,RC20,0.0004181132956204806,method better,7.480516629263077e-08,method better
+comparison,cmaes,10000,RC21,1.9384042420382598e-08,method better,7.480516629263077e-08,method better
+comparison,cmaes,10000,RC22,1.2434417260597893e-06,method better,1.0362014383831577e-06,method better
+comparison,cmaes,10000,RC23,7.078281124247768e-08,method better,1.3465889611765243e-07,method better
+comparison,cmaes,10000,RC24,7.078281124247768e-08,method better,7.480516629263077e-08,method better
+comparison,cmaes,10000,RC25,0.0008187204342844567,clonalopt better,0.0005848003102031834,clonalopt better
+comparison,cmaes,10000,RC26,1.4593625316016057e-07,method better,1.2508821699442335e-07,method better
+comparison,cmaes,10000,RC27,1.2268714037125976e-06,method better,2.356280824729294e-06,method better
+comparison,cmaes,10000,RC28,5.545237089221082e-09,method better,7.480516629263077e-08,method better
+comparison,cmaes,10000,RC29,5.545237089221082e-09,method better,7.480516629263077e-08,method better
+comparison,cmaes,10000,RC30,0.0048250788814830714,clonalopt better,0.04164704348120659,clonalopt better
+comparison,cmaes,10000,RC31,1.0,no significant difference,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC32,0.0019408291097947929,method better,5.695797909498386e-08,method better
+comparison,cmaes,10000,RC33,7.078281124247768e-08,method better,7.480516629263077e-08,method better
+comparison,cmaes,10000,RC34,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC35,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC36,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC37,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC38,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC39,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC40,6.213396213157582e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC41,5.545237089221082e-09,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC42,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC43,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC44,7.078281124247768e-08,method better,7.480516629263077e-08,method better
+comparison,cmaes,10000,RC45,4.26413062648016e-07,clonalopt better,3.6081105300985964e-07,clonalopt better
+comparison,cmaes,10000,RC46,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC47,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC48,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC49,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC50,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC51,0.09427378040383486,no significant difference,0.04713689020191743,clonalopt better
+comparison,cmaes,10000,RC52,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC53,0.0008187204342844567,method better,0.0005848003102031834,method better
+comparison,cmaes,10000,RC54,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,10000,RC55,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC56,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,10000,RC57,7.078281124247768e-08,clonalopt better,7.480516629263077e-08,clonalopt better
+comparison,cmaes,100000,RC01,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,100000,RC02,1.8286832472059055e-08,method better,6.882659735261397e-08,method better
+comparison,cmaes,100000,RC03,0.00953910545123062,method better,0.005087522907322997,method better
+comparison,cmaes,100000,RC04,0.00025403359384783145,method better,0.00014847572399224278,method better
+comparison,cmaes,100000,RC05,4.9370873756800226e-05,method better,2.995935979792801e-05,method better
+comparison,cmaes,100000,RC06,0.004660316428023937,clonalopt better,0.0029433577440151184,clonalopt better
+comparison,cmaes,100000,RC07,0.009590516115309155,clonalopt better,0.005087522907322997,clonalopt better
+comparison,cmaes,100000,RC08,1.0,no significant difference,5.864479270422779e-08,method better
+comparison,cmaes,100000,RC09,1.0,no significant difference,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC10,1.0,no significant difference,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC11,2.659779974843046e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC12,0.0004408250927897044,method better,9.27627709818613e-08,method better
+comparison,cmaes,100000,RC13,1.0,no significant difference,5.545237089221082e-09,method better
+comparison,cmaes,100000,RC14,0.005134630175699329,method better,0.0031378295518162563,method better
+comparison,cmaes,100000,RC15,5.545237089221082e-09,method better,6.13478925048879e-08,method better
+comparison,cmaes,100000,RC16,5.545237089221082e-09,method better,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC17,1.8286832472059055e-08,method better,1.1123995766240854e-07,method better
+comparison,cmaes,100000,RC18,2.863364001047713e-05,method better,5.545237089221082e-09,method better
+comparison,cmaes,100000,RC19,0.27114131973689054,no significant difference,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC20,0.0004371184454214115,method better,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC21,1.8286832472059055e-08,method better,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC22,6.506142395455241e-08,method better,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC23,0.27114131973689054,no significant difference,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC24,6.506142395455241e-08,method better,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC25,0.003740220183973299,method better,0.002535605442817192,method better
+comparison,cmaes,100000,RC26,6.506142395455241e-08,method better,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC27,5.545237089221082e-09,method better,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC28,5.545237089221082e-09,method better,5.545237089221082e-09,method better
+comparison,cmaes,100000,RC29,5.545237089221082e-09,method better,6.293626951833302e-08,method better
+comparison,cmaes,100000,RC30,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,100000,RC31,1.0,no significant difference,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC32,0.002264300628093925,method better,5.545237089221082e-09,method better
+comparison,cmaes,100000,RC33,5.545237089221082e-09,method better,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC34,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC35,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC36,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC37,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC38,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC39,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC40,6.75743172812629e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC41,5.545237089221082e-09,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC42,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC43,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC44,6.506142395455241e-08,method better,6.905468658999277e-08,method better
+comparison,cmaes,100000,RC45,0.008231426652146758,method better,0.004630177491832551,method better
+comparison,cmaes,100000,RC46,1.0,no significant difference,0.45701012368949684,no significant difference
+comparison,cmaes,100000,RC47,1.0,no significant difference,1.0,no significant difference
+comparison,cmaes,100000,RC48,5.381838262419284e-06,clonalopt better,3.189237488841057e-06,clonalopt better
+comparison,cmaes,100000,RC49,5.32310027009059e-07,clonalopt better,3.3039932710907115e-07,clonalopt better
+comparison,cmaes,100000,RC50,4.07383564477735e-06,clonalopt better,2.473400212900534e-06,clonalopt better
+comparison,cmaes,100000,RC51,0.5022949633334495,no significant difference,0.2739790709091543,no significant difference
+comparison,cmaes,100000,RC52,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC53,0.9140202473789937,no significant difference,0.45701012368949684,no significant difference
+comparison,cmaes,100000,RC54,0.005134630175699329,clonalopt better,0.0031378295518162563,clonalopt better
+comparison,cmaes,100000,RC55,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC56,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,cmaes,100000,RC57,6.506142395455241e-08,clonalopt better,6.905468658999277e-08,clonalopt better
+comparison,slsqp,1000,RC01,6.172883774058125e-08,clonalopt better,7.757572800717265e-08,clonalopt better
+comparison,slsqp,1000,RC02,1.159551252790846e-06,clonalopt better,1.159551252790846e-06,clonalopt better
+comparison,slsqp,1000,RC03,1.7227292990116149e-06,method better,1.7227292990116149e-06,method better
+comparison,slsqp,1000,RC04,6.172883774058125e-08,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC05,2.6643274893637105e-07,method better,3.5866785462326804e-07,method better
+comparison,slsqp,1000,RC06,0.12330120763630878,no significant difference,0.12332394534585718,no significant difference
+comparison,slsqp,1000,RC07,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC08,5.895269625445613e-08,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC09,5.139545088363329e-07,method better,5.139545088363329e-07,method better
+comparison,slsqp,1000,RC10,5.321379583877178e-09,method better,7.754365963326006e-08,method better
+comparison,slsqp,1000,RC11,6.172883774058125e-08,clonalopt better,7.757572800717265e-08,clonalopt better
+comparison,slsqp,1000,RC12,6.172883774058125e-08,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC13,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC14,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC15,5.447952228006677e-09,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC16,6.172883774058125e-08,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC17,5.447952228006677e-09,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC18,0.001345047262825507,clonalopt better,0.0013472297042089335,clonalopt better
+comparison,slsqp,1000,RC19,5.447952228006677e-09,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC20,5.447952228006677e-09,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC21,5.447952228006677e-09,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC22,6.172883774058125e-08,clonalopt better,7.757572800717265e-08,clonalopt better
+comparison,slsqp,1000,RC23,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC24,0.02030039265879151,clonalopt better,0.02030039265879151,clonalopt better
+comparison,slsqp,1000,RC25,0.8180645469197998,no significant difference,0.8180645469197998,no significant difference
+comparison,slsqp,1000,RC26,6.172883774058125e-08,clonalopt better,7.757572800717265e-08,clonalopt better
+comparison,slsqp,1000,RC27,0.000857340071997734,clonalopt better,0.0008577071216313356,clonalopt better
+comparison,slsqp,1000,RC28,0.001345047262825507,clonalopt better,0.0013472297042089335,clonalopt better
+comparison,slsqp,1000,RC29,5.447952228006677e-09,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC30,3.501829163520022e-07,clonalopt better,3.5866785462326804e-07,clonalopt better
+comparison,slsqp,1000,RC31,1.6823885874294327e-08,clonalopt better,7.757572800717265e-08,clonalopt better
+comparison,slsqp,1000,RC32,5.447952228006677e-09,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC33,0.002573608613268906,method better,0.002573608613268906,method better
+comparison,slsqp,1000,RC34,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC35,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC36,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC37,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC38,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC39,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC40,2.3614743157746525e-07,clonalopt better,2.3614743157746525e-07,clonalopt better
+comparison,slsqp,1000,RC41,5.447952228006677e-09,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC42,0.09899449232089043,no significant difference,0.09899449232089043,no significant difference
+comparison,slsqp,1000,RC43,0.0021440866669497453,method better,0.0021440866669497453,method better
+comparison,slsqp,1000,RC44,1.7199629836733209e-07,method better,1.7199629836733209e-07,method better
+comparison,slsqp,1000,RC45,0.0738238750695774,no significant difference,0.0738238750695774,no significant difference
+comparison,slsqp,1000,RC46,4.756145698766332e-07,method better,4.756145698766332e-07,method better
+comparison,slsqp,1000,RC47,6.932730250391033e-07,method better,6.932730250391033e-07,method better
+comparison,slsqp,1000,RC48,6.532405051828254e-06,method better,6.532405051828254e-06,method better
+comparison,slsqp,1000,RC49,6.172883774058125e-08,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC50,8.498496087922204e-06,method better,8.520383140302289e-06,method better
+comparison,slsqp,1000,RC51,1.1088728149206588e-07,method better,1.1088728149206588e-07,method better
+comparison,slsqp,1000,RC52,5.447952228006677e-09,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC53,5.447952228006677e-09,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC54,6.172883774058125e-08,method better,7.757572800717265e-08,method better
+comparison,slsqp,1000,RC55,0.40641150056885467,no significant difference,0.40641150056885467,no significant difference
+comparison,slsqp,1000,RC56,1.0,no significant difference,1.0,no significant difference
+comparison,slsqp,1000,RC57,6.172883774058125e-08,method better,7.757572800717265e-08,method better
+comparison,slsqp,10000,RC01,6.623612795366654e-08,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC02,7.100955849467204e-08,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC03,2.2816340352443256e-08,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC04,1.6587608124424558e-05,method better,9.952564874654736e-06,method better
+comparison,slsqp,10000,RC05,6.623612795366654e-08,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC06,0.22796605806397258,no significant difference,0.06252484624136226,no significant difference
+comparison,slsqp,10000,RC07,6.623612795366654e-08,method better,1.904518136176381e-07,method better
+comparison,slsqp,10000,RC08,1.0,no significant difference,3.5347960144568804e-06,method better
+comparison,slsqp,10000,RC09,1.388399149225915e-07,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC10,1.0,no significant difference,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC11,4.042565214179692e-08,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC12,0.01884137418166448,method better,0.0007986957974031564,method better
+comparison,slsqp,10000,RC13,1.0,no significant difference,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC14,0.10408896182083573,no significant difference,0.03694704012843245,method better
+comparison,slsqp,10000,RC15,5.545237089221082e-09,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC16,6.623612795366654e-08,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC17,1.9018305770941417e-08,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC18,8.129907040942838e-08,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC19,0.1668561967611634,no significant difference,7.306507964684113e-08,method better
+comparison,slsqp,10000,RC20,0.00034209269641675684,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC21,1.9018305770941417e-08,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC22,6.623612795366654e-08,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC23,6.623612795366654e-08,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC24,0.03369285779699455,clonalopt better,0.016846428898497277,clonalopt better
+comparison,slsqp,10000,RC25,0.21855298042469348,no significant difference,0.06252484624136226,no significant difference
+comparison,slsqp,10000,RC26,6.623612795366654e-08,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC27,3.16197192118274e-06,method better,4.526209142761146e-06,method better
+comparison,slsqp,10000,RC28,0.0026519020605210958,method better,0.0022820578558663683,method better
+comparison,slsqp,10000,RC29,5.545237089221082e-09,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC30,2.2340901554428823e-08,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC31,0.40583940524612055,no significant difference,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC32,0.0017251814309287047,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC33,5.545237089221082e-09,method better,7.177059519156164e-08,method better
+comparison,slsqp,10000,RC34,0.025183212691779134,method better,0.015203802744061617,method better
+comparison,slsqp,10000,RC35,1.4269747470511437e-05,method better,8.83365319603089e-06,method better
+comparison,slsqp,10000,RC36,6.623612795366654e-08,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC37,1.2230114338148732e-05,method better,7.782800033367375e-06,method better
+comparison,slsqp,10000,RC38,8.086283200115546e-05,method better,4.681532379014263e-05,method better
+comparison,slsqp,10000,RC39,6.675962463339512e-07,method better,4.878587953978874e-07,method better
+comparison,slsqp,10000,RC40,3.2065244042845956e-07,clonalopt better,2.7465024971938777e-07,clonalopt better
+comparison,slsqp,10000,RC41,1.0,no significant difference,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC42,0.03391471068281802,method better,0.016846428898497277,method better
+comparison,slsqp,10000,RC43,0.03369285779699455,method better,0.016846428898497277,method better
+comparison,slsqp,10000,RC44,3.020128879256932e-07,method better,2.291132253229397e-07,method better
+comparison,slsqp,10000,RC45,6.623612795366654e-08,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC46,1.7564203841432927e-07,method better,1.4051363073146342e-07,method better
+comparison,slsqp,10000,RC47,9.563514623199208e-08,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC48,1.546020291288217e-06,method better,1.1131346097275162e-06,method better
+comparison,slsqp,10000,RC49,1.842176901674011e-06,method better,1.3048753053524247e-06,method better
+comparison,slsqp,10000,RC50,9.563514623199208e-08,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC51,4.4281356505755504e-07,method better,3.280100481907815e-07,method better
+comparison,slsqp,10000,RC52,5.545237089221082e-09,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC53,5.545237089221082e-09,method better,7.681314139759154e-08,method better
+comparison,slsqp,10000,RC54,0.0008444985635020522,method better,0.0005009235669757356,method better
+comparison,slsqp,10000,RC55,6.623612795366654e-08,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC56,6.623612795366654e-08,clonalopt better,7.681314139759154e-08,clonalopt better
+comparison,slsqp,10000,RC57,6.623612795366654e-08,method better,7.681314139759154e-08,method better
+comparison,slsqp,100000,RC01,0.00015063532002692346,clonalopt better,7.088720942443457e-05,clonalopt better
+comparison,slsqp,100000,RC02,1.7711057368309892e-07,clonalopt better,1.1069410855193684e-07,clonalopt better
+comparison,slsqp,100000,RC03,5.545237089221082e-09,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC04,0.015036875344765843,method better,0.0050122917815886145,method better
+comparison,slsqp,100000,RC05,5.6575151264828187e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC06,5.545237089221082e-09,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC07,5.545237089221082e-09,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC08,1.0,no significant difference,0.08709308899871118,no significant difference
+comparison,slsqp,100000,RC09,0.1668561967611634,no significant difference,7.534838842214853e-08,clonalopt better
+comparison,slsqp,100000,RC10,1.0,no significant difference,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC11,2.3768246583703815e-08,clonalopt better,7.534838842214853e-08,clonalopt better
+comparison,slsqp,100000,RC12,0.00013698290802653966,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC13,1.0,no significant difference,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC14,5.545237089221082e-09,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC15,5.545237089221082e-09,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC16,4.467581128020932e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC17,1.6823885874294327e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC18,0.00043004284491752305,clonalopt better,0.00015009016113855562,clonalopt better
+comparison,slsqp,100000,RC19,0.1668561967611634,no significant difference,3.7463411033495704e-08,method better
+comparison,slsqp,100000,RC20,0.00030408239681489497,method better,6.918906594589994e-08,method better
+comparison,slsqp,100000,RC21,1.6823885874294327e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC22,1.8998377933580654e-07,clonalopt better,1.1564230046527356e-07,clonalopt better
+comparison,slsqp,100000,RC23,1.689912052734611e-08,clonalopt better,7.534838842214853e-08,clonalopt better
+comparison,slsqp,100000,RC24,0.006850368653792253,method better,0.0031902528515997956,method better
+comparison,slsqp,100000,RC25,1.6823885874294327e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC26,5.6575151264828187e-08,clonalopt better,7.534838842214853e-08,clonalopt better
+comparison,slsqp,100000,RC27,5.545237089221082e-09,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC28,5.545237089221082e-09,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC29,5.545237089221082e-09,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC30,0.0005736209323792782,clonalopt better,6.1156060587906164e-06,clonalopt better
+comparison,slsqp,100000,RC31,1.0,no significant difference,7.534838842214853e-08,clonalopt better
+comparison,slsqp,100000,RC32,0.0012938860731965284,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC33,5.545237089221082e-09,method better,6.570312796560995e-08,method better
+comparison,slsqp,100000,RC34,5.545237089221082e-09,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC35,5.6575151264828187e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC36,5.6575151264828187e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC37,7.794556157583969e-06,method better,4.1023979776757735e-06,method better
+comparison,slsqp,100000,RC38,5.6575151264828187e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC39,8.805754706722878e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC40,0.0005913489398267985,clonalopt better,0.0031902528515997956,clonalopt better
+comparison,slsqp,100000,RC41,1.0,no significant difference,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC42,7.207802528935449e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC43,1.0727442861231888e-07,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC44,5.6575151264828187e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC45,6.086533585257603e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC46,6.086533585257603e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC47,1.0727442861231888e-07,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC48,3.794719248800159e-07,method better,2.2026621807271412e-07,method better
+comparison,slsqp,100000,RC49,3.2226355463813795e-07,method better,1.9042846410435425e-07,method better
+comparison,slsqp,100000,RC50,5.6575151264828187e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC51,0.0031378295518162563,method better,0.0017115433918997764,method better
+comparison,slsqp,100000,RC52,5.545237089221082e-09,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC53,5.6575151264828187e-08,method better,7.534838842214853e-08,method better
+comparison,slsqp,100000,RC54,1.0,no significant difference,0.93813717383897,no significant difference
+comparison,slsqp,100000,RC55,5.6575151264828187e-08,clonalopt better,7.534838842214853e-08,clonalopt better
+comparison,slsqp,100000,RC56,5.6575151264828187e-08,clonalopt better,7.534838842214853e-08,clonalopt better
+comparison,slsqp,100000,RC57,7.409028817654164e-06,method better,4.07496584970979e-06,method better
+comparison,random,1000,RC01,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC02,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC03,1.2420770453324224e-07,clonalopt better,1.1592719089769277e-07,clonalopt better
+comparison,random,1000,RC04,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC05,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC06,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC07,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC08,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC09,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC10,0.00036166211033031705,clonalopt better,0.00036166211033031705,clonalopt better
+comparison,random,1000,RC11,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC12,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC13,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC14,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC15,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC16,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC17,3.370983714288088e-05,clonalopt better,3.370983714288088e-05,clonalopt better
+comparison,random,1000,RC18,2.6752013564671663e-06,clonalopt better,2.6752013564671663e-06,clonalopt better
+comparison,random,1000,RC19,1.0256180004834617e-06,clonalopt better,9.401498337765066e-07,clonalopt better
+comparison,random,1000,RC20,1.0464600139791895e-06,clonalopt better,9.513272854356268e-07,clonalopt better
+comparison,random,1000,RC21,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC22,1.2420770453324224e-07,clonalopt better,1.1592719089769277e-07,clonalopt better
+comparison,random,1000,RC23,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC24,1.0464600139791895e-06,clonalopt better,9.513272854356268e-07,clonalopt better
+comparison,random,1000,RC25,0.06252484624136226,no significant difference,0.06252484624136226,no significant difference
+comparison,random,1000,RC26,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC27,5.805662843548596e-06,clonalopt better,5.805662843548596e-06,clonalopt better
+comparison,random,1000,RC28,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC29,0.00015594674938751557,clonalopt better,0.00015594674938751557,clonalopt better
+comparison,random,1000,RC30,7.56334048578604e-05,clonalopt better,7.56334048578604e-05,clonalopt better
+comparison,random,1000,RC31,1.2379401612498202e-06,clonalopt better,8.782101920716464e-08,clonalopt better
+comparison,random,1000,RC32,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC33,1.2420770453324224e-07,clonalopt better,1.1592719089769277e-07,clonalopt better
+comparison,random,1000,RC34,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC35,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC36,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC37,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC38,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC39,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC40,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC41,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC42,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC43,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC44,0.12060767859094357,no significant difference,0.12060767859094357,no significant difference
+comparison,random,1000,RC45,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC46,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC47,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC48,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC49,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC50,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC51,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC52,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC53,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC54,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC55,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC56,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,1000,RC57,7.996690343666208e-08,clonalopt better,7.996690343666208e-08,clonalopt better
+comparison,random,10000,RC01,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC02,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC03,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC04,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC05,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC06,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC07,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC08,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC09,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC10,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC11,4.211005431437179e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC12,6.309152102726757e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC13,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC14,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC15,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC16,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC17,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC18,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC19,2.0436145753999945e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC20,5.559527591124909e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC21,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC22,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC23,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC24,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC25,8.919625021468045e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC26,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC27,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC28,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC29,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC30,2.589793708476198e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC31,1.0,no significant difference,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC32,4.965227187457979e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC33,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC34,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC35,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC36,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC37,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC38,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC39,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC40,5.726071019968753e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC41,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC42,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC43,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC44,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC45,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC46,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC47,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC48,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC49,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC50,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC51,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC52,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC53,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC54,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC55,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC56,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,10000,RC57,6.370453011822992e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC01,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC02,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC03,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC04,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC05,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC06,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC07,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC08,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC09,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC10,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC11,2.8295531647266447e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC12,5.604239721671545e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC13,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC14,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC15,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC16,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC17,2.0511989888378868e-06,clonalopt better,1.6409591910703094e-06,clonalopt better
+comparison,random,100000,RC18,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC19,2.27877195855174e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC20,5.44370409964314e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC21,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC22,0.004236509043860198,clonalopt better,0.0028243393625734655,clonalopt better
+comparison,random,100000,RC23,2.0436145753999945e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC24,1.3273177622999516e-06,clonalopt better,1.1060981352499596e-06,clonalopt better
+comparison,random,100000,RC25,0.004236509043860198,clonalopt better,0.0028243393625734655,clonalopt better
+comparison,random,100000,RC26,2.0511989888378868e-06,clonalopt better,1.6409591910703094e-06,clonalopt better
+comparison,random,100000,RC27,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC28,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC29,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC30,1.2245956843876735e-07,clonalopt better,2.985013122237227e-07,clonalopt better
+comparison,random,100000,RC31,1.0,no significant difference,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC32,4.965227187457979e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC33,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC34,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC35,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC36,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC37,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC38,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC39,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC40,5.230338881585481e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC41,5.545237089221082e-09,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC42,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC43,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC44,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC45,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC46,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC47,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC48,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC49,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC50,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC51,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC52,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC53,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC54,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC55,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC56,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+comparison,random,100000,RC57,6.364704517293171e-08,clonalopt better,8.069240481642457e-08,clonalopt better
+control,step-size control,1000,RC01,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC02,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC03,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC04,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC05,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC06,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC07,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC08,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC09,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC10,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC11,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC12,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC13,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC14,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC15,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC16,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC17,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC18,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC19,0.04552602767944336,control better,0.04552602767944336,control better
+control,step-size control,1000,RC20,0.02490234375,control better,0.02490234375,control better
+control,step-size control,1000,RC21,0.014412403106689453,control better,0.014412403106689453,control better
+control,step-size control,1000,RC22,0.008452177047729492,control better,0.008452177047729492,control better
+control,step-size control,1000,RC23,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC24,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC25,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC26,8.678436279296875e-05,control better,8.678436279296875e-05,control better
+control,step-size control,1000,RC27,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC28,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC29,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC30,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC31,1.0,no significant difference,0.32392680644989014,no significant difference
+control,step-size control,1000,RC32,0.008452177047729492,control better,0.008452177047729492,control better
+control,step-size control,1000,RC33,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,1000,RC34,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC35,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC36,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC37,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC38,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC39,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC40,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC41,0.001068711280822754,control worse,0.001068711280822754,control worse
+control,step-size control,1000,RC42,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC43,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC44,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC45,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC46,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC47,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC48,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC49,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC50,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC51,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC52,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC53,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC54,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC55,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC56,1.0,no significant difference,1.0,no significant difference
+control,step-size control,1000,RC57,1.0,no significant difference,1.0,no significant difference
+control,step-size control,10000,RC01,0.01123046875,control better,0.01025390625,control better
+control,step-size control,10000,RC02,0.061159729957580566,no significant difference,0.061159729957580566,no significant difference
+control,step-size control,10000,RC03,0.061159729957580566,no significant difference,0.061159729957580566,no significant difference
+control,step-size control,10000,RC04,0.01912093162536621,control better,0.017299890518188477,control better
+control,step-size control,10000,RC05,0.026245951652526855,control better,0.061159729957580566,no significant difference
+control,step-size control,10000,RC06,0.01912093162536621,control better,0.017299890518188477,control better
+control,step-size control,10000,RC07,0.061159729957580566,no significant difference,0.061159729957580566,no significant difference
+control,step-size control,10000,RC08,0.0029296875,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC09,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC10,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC11,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC12,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC13,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC14,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC15,4.8041343688964844e-05,control better,4.3392181396484375e-05,control better
+control,step-size control,10000,RC16,0.061159729957580566,no significant difference,0.061159729957580566,no significant difference
+control,step-size control,10000,RC17,0.3895672559738159,no significant difference,0.30299675464630127,no significant difference
+control,step-size control,10000,RC18,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC19,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC20,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC21,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC22,0.01912093162536621,control better,0.017299890518188477,control better
+control,step-size control,10000,RC23,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC24,0.8620171546936035,no significant difference,0.6465128660202026,no significant difference
+control,step-size control,10000,RC25,1.0,no significant difference,1.0,no significant difference
+control,step-size control,10000,RC26,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC27,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC28,0.01912093162536621,control better,0.017299890518188477,control better
+control,step-size control,10000,RC29,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC30,4.8041343688964844e-05,control better,4.3392181396484375e-05,control better
+control,step-size control,10000,RC31,1.0,no significant difference,3.3974647521972656e-06,control better
+control,step-size control,10000,RC32,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC33,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC34,4.8041343688964844e-05,control better,4.3392181396484375e-05,control better
+control,step-size control,10000,RC35,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC36,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC37,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC38,7.748603820800781e-05,control better,6.854534149169922e-05,control better
+control,step-size control,10000,RC39,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC40,0.07197380065917969,no significant difference,0.061159729957580566,no significant difference
+control,step-size control,10000,RC41,1.0,no significant difference,3.3974647521972656e-06,control better
+control,step-size control,10000,RC42,0.0002741813659667969,control better,0.00024127960205078125,control better
+control,step-size control,10000,RC43,0.01123046875,control better,0.01025390625,control better
+control,step-size control,10000,RC44,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC45,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC46,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC47,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC48,4.8041343688964844e-05,control better,4.3392181396484375e-05,control better
+control,step-size control,10000,RC49,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,10000,RC50,4.8041343688964844e-05,control better,4.3392181396484375e-05,control better
+control,step-size control,10000,RC51,1.0,no significant difference,1.0,no significant difference
+control,step-size control,10000,RC52,0.061159729957580566,no significant difference,0.061159729957580566,no significant difference
+control,step-size control,10000,RC53,1.0,no significant difference,1.0,no significant difference
+control,step-size control,10000,RC54,1.0,no significant difference,1.0,no significant difference
+control,step-size control,10000,RC55,0.026245951652526855,control better,0.061159729957580566,no significant difference
+control,step-size control,10000,RC56,1.0,no significant difference,1.0,no significant difference
+control,step-size control,10000,RC57,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC01,1.0,no significant difference,1.0,no significant difference
+control,step-size control,100000,RC02,1.0,no significant difference,1.0,no significant difference
+control,step-size control,100000,RC03,0.6925640106201172,no significant difference,0.5627082586288452,no significant difference
+control,step-size control,100000,RC04,0.0005829334259033203,control better,0.0005246400833129883,control better
+control,step-size control,100000,RC05,1.0,no significant difference,1.0,no significant difference
+control,step-size control,100000,RC06,0.6925640106201172,no significant difference,0.5627082586288452,no significant difference
+control,step-size control,100000,RC07,0.2633993625640869,no significant difference,0.21949946880340576,no significant difference
+control,step-size control,100000,RC08,1.0,no significant difference,3.3974647521972656e-06,control better
+control,step-size control,100000,RC09,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC10,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC11,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC12,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC13,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC14,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC15,1.0,no significant difference,1.0,no significant difference
+control,step-size control,100000,RC16,0.0005829334259033203,control worse,0.0005246400833129883,control worse
+control,step-size control,100000,RC17,1.0,no significant difference,1.0,no significant difference
+control,step-size control,100000,RC18,1.0,no significant difference,1.0,no significant difference
+control,step-size control,100000,RC19,0.0005829334259033203,control better,0.0005246400833129883,control better
+control,step-size control,100000,RC20,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC21,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC22,1.0,no significant difference,1.0,no significant difference
+control,step-size control,100000,RC23,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC24,0.08154630661010742,no significant difference,0.06931436061859131,no significant difference
+control,step-size control,100000,RC25,0.6925640106201172,no significant difference,0.5627082586288452,no significant difference
+control,step-size control,100000,RC26,0.2633993625640869,no significant difference,0.21949946880340576,no significant difference
+control,step-size control,100000,RC27,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC28,1.0,no significant difference,1.0,no significant difference
+control,step-size control,100000,RC29,0.003600001335144043,control better,0.0031304359436035156,control better
+control,step-size control,100000,RC30,0.08154630661010742,no significant difference,0.06931436061859131,no significant difference
+control,step-size control,100000,RC31,1.0,no significant difference,3.3974647521972656e-06,control better
+control,step-size control,100000,RC32,0.0005829334259033203,control better,0.0005246400833129883,control better
+control,step-size control,100000,RC33,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC34,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC35,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC36,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC37,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC38,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC39,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC40,0.03242146968841553,control better,0.027789831161499023,control better
+control,step-size control,100000,RC41,1.0,no significant difference,3.3974647521972656e-06,control better
+control,step-size control,100000,RC42,0.0005829334259033203,control better,0.0005246400833129883,control better
+control,step-size control,100000,RC43,0.0008611679077148438,control better,0.0007535219192504883,control better
+control,step-size control,100000,RC44,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC45,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC46,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC47,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC48,4.9591064453125e-05,control better,4.494190216064453e-05,control better
+control,step-size control,100000,RC49,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC50,0.0005829334259033203,control better,0.0005246400833129883,control better
+control,step-size control,100000,RC51,1.0,no significant difference,1.0,no significant difference
+control,step-size control,100000,RC52,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC53,1.0,no significant difference,1.0,no significant difference
+control,step-size control,100000,RC54,0.0107421875,control better,0.00927734375,control better
+control,step-size control,100000,RC55,4.9591064453125e-05,control better,4.494190216064453e-05,control better
+control,step-size control,100000,RC56,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+control,step-size control,100000,RC57,3.3974647521972656e-06,control better,3.3974647521972656e-06,control better
+overall,"step-size control, 45 other problems: control against no control",1000,all,0.06747172039467841,not significant,0.05983372817308364,not significant
+overall,"step-size control, 45 other problems: control against no control",10000,all,1.2223608791828156e-08,significant,2.4897118166218343e-08,significant
+overall,"step-size control, 45 other problems: control against no control",100000,all,2.4137552827596664e-05,significant,3.0847457337793903e-07,significant
+overall,"step-size control, development problems: control against no control",1000,all,0.92578125,not significant,0.8748509291024451,not significant
+overall,"step-size control, development problems: control against no control",10000,all,0.01171875,significant,0.006057089377919807,significant
+overall,"step-size control, development problems: control against no control",100000,all,0.01171875,significant,0.006057089377919807,significant
+overall,changed settings (settings): population-10,1000,all,3.637978807091713e-11,significant,5.290623127483579e-09,significant
+overall,changed settings (settings): population-50,1000,all,6.912159733474255e-10,significant,4.301910276903968e-09,significant
+overall,changed settings (settings): population-100,1000,all,9.75887815002352e-10,significant,6.325760104697934e-10,significant
+overall,changed settings (settings): clone_factor-0.7,1000,all,1.57160684466362e-09,significant,9.054663244042359e-09,significant
+overall,changed settings (settings): clone_factor-2.8,1000,all,5.683623385266401e-07,significant,1.655589159580906e-07,significant
+overall,changed settings (settings): cloning-equal,1000,all,0.010568352240625245,significant,0.00035396020856686675,significant
+overall,changed settings (settings): decay-0,1000,all,6.294692684605252e-05,significant,9.12715979083679e-05,significant
+overall,changed settings (settings): decay-2.5,1000,all,0.030204702065020683,significant,0.007141418582047436,significant
+overall,changed settings (settings): decay-5,1000,all,0.08631573869479325,not significant,0.008513200769942034,significant
+overall,changed settings (settings): newcomer_share-0,1000,all,1.0,not significant,0.4408716959431048,not significant
+overall,changed settings (settings): newcomer_share-0.2,1000,all,1.0,not significant,1.0,not significant
+overall,changed settings (settings): adaptive-off,1000,all,1.0,not significant,0.5146740129108882,not significant
+overall,changed settings (settings): target_success-0.1,1000,all,0.00010388926602900028,significant,0.00023812202835279123,significant
+overall,changed settings (settings): target_success-0.3,1000,all,0.010568352240625245,significant,0.0071599173099305465,significant
+overall,changed settings (settings): step_factor-1.1,1000,all,1.0,not significant,1.0,not significant
+overall,changed settings (settings): step_factor-1.6,1000,all,1.0,not significant,0.4292180962157016,not significant
+overall,changed settings (settings): repair_steps-0,1000,all,0.00018335593267693184,significant,1.655589159580906e-07,significant
+overall,changed settings (settings): repair_steps-3,1000,all,1.0,not significant,0.9126255812971409,not significant
+overall,changed settings (settings): repair_steps-10,1000,all,1.0,not significant,1.0,not significant
+overall,changed settings (settings): clonal-elements-off,1000,all,1.294380808758433e-05,significant,9.73975684705966e-07,significant
+overall,changed settings (settings): population-10,10000,all,1.0,not significant,0.44595873415928583,not significant
+overall,changed settings (settings): population-50,10000,all,0.02720536623382941,significant,0.00043409061192261505,significant
+overall,changed settings (settings): population-100,10000,all,1.1641241144388914e-06,significant,1.1660263433502388e-07,significant
+overall,changed settings (settings): clone_factor-0.7,10000,all,1.0,not significant,0.44595873415928583,not significant
+overall,changed settings (settings): clone_factor-2.8,10000,all,0.4050341920083156,not significant,0.006764289879008774,significant
+overall,changed settings (settings): cloning-equal,10000,all,1.6031262930482626e-05,significant,5.155146769326421e-07,significant
+overall,changed settings (settings): decay-0,10000,all,0.25419391691684723,not significant,0.0001338943332079016,significant
+overall,changed settings (settings): decay-2.5,10000,all,1.0,not significant,1.0,not significant
+overall,changed settings (settings): decay-5,10000,all,0.01050653395941481,significant,0.1432634611003539,not significant
+overall,changed settings (settings): newcomer_share-0,10000,all,1.0,not significant,0.44595873415928583,not significant
+overall,changed settings (settings): newcomer_share-0.2,10000,all,1.0,not significant,0.16035875008877243,not significant
+overall,changed settings (settings): adaptive-off,10000,all,5.675246939063072e-10,significant,1.4878422863970645e-09,significant
+overall,changed settings (settings): target_success-0.1,10000,all,0.591302911627281,not significant,0.0024515514751713985,significant
+overall,changed settings (settings): target_success-0.3,10000,all,1.0,not significant,0.037572037499744214,significant
+overall,changed settings (settings): step_factor-1.1,10000,all,0.5736279511511384,not significant,0.03015487694927723,significant
+overall,changed settings (settings): step_factor-1.6,10000,all,1.0,not significant,1.0,not significant
+overall,changed settings (settings): repair_steps-0,10000,all,4.965841071680188e-08,significant,1.3999825689300725e-09,significant
+overall,changed settings (settings): repair_steps-3,10000,all,1.0,not significant,1.0,not significant
+overall,changed settings (settings): repair_steps-10,10000,all,1.0,not significant,0.3007299383507541,not significant
+overall,changed settings (settings): clonal-elements-off,10000,all,7.644121069461107e-08,significant,2.141129004944047e-08,significant
+overall,changed settings (populations): population-50,1000,all,1.0913936421275139e-10,significant,2.2641633036336676e-10,significant
+overall,changed settings (populations): population-100,1000,all,1.318767317570746e-10,significant,6.325760104697934e-11,significant
+overall,changed settings (populations): population-50,10000,all,0.003548526030499488,significant,3.100647228018679e-05,significant
+overall,changed settings (populations): population-100,10000,all,1.4551551430486143e-07,significant,1.3717956980591044e-08,significant
+overall,changed settings (populations): population-50,100000,all,0.00901203666580841,significant,0.03889330449513281,significant
+overall,changed settings (populations): population-100,100000,all,0.03990406234515831,significant,0.35397019827589293,not significant
+overall,changed settings (elements): evolution strategy,1000,all,1.0188978194491938e-06,significant,7.627094163692896e-08,significant
+overall,changed settings (elements): evolution strategy,10000,all,0.17341271816985682,not significant,0.22496130558048133,not significant
+overall,changed settings (elements): evolution strategy,100000,all,0.0003321054973639548,significant,4.645749818327896e-07,significant
+overall,optimizers: es,1000,all,0.06670261671843036,not significant,0.0018756972161831662,significant
+overall,optimizers: de,1000,all,0.17849233983179147,not significant,0.0009091124223136511,significant
+overall,optimizers: isres,1000,all,2.2865147002448794e-05,significant,6.250775915691605e-08,significant
+overall,optimizers: cmaes,1000,all,1.0,not significant,0.3778173358824768,not significant
+overall,optimizers: slsqp,1000,all,0.6251083052170543,not significant,0.06981104120138018,not significant
+overall,optimizers: random,1000,all,1.6370904631912708e-11,significant,3.255220054945528e-10,significant
+overall,optimizers: es,10000,all,1.0,not significant,0.9055158109749781,not significant
+overall,optimizers: de,10000,all,0.23104777646949515,not significant,9.924013178241765e-05,significant
+overall,optimizers: isres,10000,all,0.15825276424584445,not significant,9.924013178241765e-05,significant
+overall,optimizers: cmaes,10000,all,1.0,not significant,0.9055158109749781,not significant
+overall,optimizers: slsqp,10000,all,0.25312206931994297,not significant,0.027478846801186323,significant
+overall,optimizers: random,10000,all,1.6370904631912708e-11,significant,3.0857155539906595e-10,significant
+overall,optimizers: es,100000,all,0.5862611893098801,not significant,0.10850736920948428,not significant
+overall,optimizers: de,100000,all,1.0,not significant,0.04272421059123229,significant
+overall,optimizers: isres,100000,all,1.0,not significant,0.015503896323819486,significant
+overall,optimizers: cmaes,100000,all,1.0,not significant,0.04272421059123229,significant
+overall,optimizers: slsqp,100000,all,0.025133925664704293,significant,0.005540563852707205,significant
+overall,optimizers: random,100000,all,1.6370904631912708e-11,significant,3.0857155539906595e-10,significant
